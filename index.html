@@ -11,83 +11,154 @@
   <link rel="alternate" hreflang="ar" href="https://aryolab.com/">
   <link rel="alternate" hreflang="en" href="https://aryolab.com/en/">
   <link rel="alternate" hreflang="x-default" href="https://aryolab.com/">
-  <link rel="icon" type="image/svg+xml" href="/assets/v2/brand/aryolab-icon.svg">
-  <link rel="apple-touch-icon" href="/assets/v2/brand/aryolab-icon-512.png">
-  <link rel="stylesheet" href="/assets/v2/site.css">
+  <link rel="icon" type="image/svg+xml" href="/assets/v3/brand/aryolab-icon.svg">
+  <link rel="apple-touch-icon" href="/assets/v3/brand/aryolab-icon-512.png">
+  <link rel="preload" as="image" type="image/webp" media="(min-width:768px)" imagesrcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/webp" media="(max-width:767px)" imagesrcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" imagesizes="100vw">
+  <link rel="stylesheet" href="/assets/v3/site.css">
   <script src="/assets/v2/en-redirect.js"></script>
+  <script src="/assets/v3/site.js"></script>
 </head>
 <body class="co">
-  <header class="wrap top">
-    <a class="brand" href="/" dir="ltr" aria-label="Aryolab">
-      <img src="/assets/v2/brand/aryolab-mark-dark.svg" alt="" width="52" height="52">
-      <span class="wordmark" lang="en">ARYO<span>LAB</span></span>
-    </a>
-    <nav class="nav">
-      <a href="#games">ألعابنا</a>
-      <a href="#contact">تواصل معنا</a>
-      <a class="lang" id="en" href="/en/" lang="en" hreflang="en">English</a>
-    </nav>
+  <header class="bar">
+    <div class="wrap">
+      <div class="bar-start">
+        <a class="brand" href="/" dir="ltr" aria-label="Aryolab">
+          <img src="/assets/v3/brand/aryolab-mark-dark.svg" alt="" width="54" height="54">
+          <span class="wordmark" lang="en">ARYO<span>LAB</span></span>
+        </a>
+        <nav>
+          <a href="#games">ألعابنا</a>
+          <a href="#contact">تواصل معنا</a>
+        </nav>
+      </div>
+      <div class="bar-end">
+        <a class="lang" id="en" href="/en/" lang="en" hreflang="en">English</a>
+        <a class="btn sm" href="/madar/">صفحة مداري</a>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section class="co-hero">
+    <section class="hero" data-slider data-auto aria-roledescription="carousel" aria-label="ألعابنا">
+      <div class="track" data-track>
+        <article class="slide">
+          <picture>
+            <source media="(max-width:767px)" type="image/webp" srcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" sizes="100vw">
+            <img class="slide-art" src="/assets/v3/img/art-madari-1920.webp" srcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" sizes="100vw" width="2576" height="1449" alt="عائلة تمشي على مسار مضيء نحو القمر، وصواريخ تتسابق فوقهم" fetchpriority="high">
+          </picture>
+          <div class="shade"></div>
+          <div class="wrap slide-body">
+            <div class="slide-text">
+              <span class="chip">متوفرة الآن</span>
+              <p class="giant">مداري</p>
+              <p class="lede">خطواتك وقودٌ لمدينتك ودولتك في سباقٍ جماعي نحو القمر.</p>
+              <div class="cta"><a class="btn" href="/madar/">صفحة مداري</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="slide">
+          <picture>
+            <source media="(max-width:767px)" type="image/webp" srcset="/assets/v3/img/art-planets-phone-640.webp 640w, /assets/v3/img/art-planets-phone-1080.webp 1080w" sizes="100vw">
+            <img class="slide-art p40" src="/assets/v3/img/art-planets-1920.webp" srcset="/assets/v3/img/art-planets-960.webp 960w, /assets/v3/img/art-planets-1440.webp 1440w, /assets/v3/img/art-planets-1920.webp 1920w, /assets/v3/img/art-planets-2576.webp 2576w" sizes="100vw" width="2576" height="1449" alt="كوكب صحراوي صغير عليه مدينة، وحوله كواكب أخرى" loading="lazy" data-late>
+          </picture>
+          <div class="shade"></div>
+          <div class="wrap slide-body">
+            <div class="slide-text">
+              <span class="chip white">قريباً</span>
+              <p class="giant two">مداري<br>بلانتس</p>
+              <p class="lede">لكل لاعب كوكبه. ابنِ مدينتك وطوّر مبانيها، وأرسل القوافل والرحلات لاستكشاف عوالم جديدة: صحراوية وبركانية وغيرها.</p>
+              <p class="note">اللعبة تحت التطوير، والصور من نسخة تجريبية.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+      <button class="arrow to-right" type="button" data-to-right aria-label="السابق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="arrow to-left" type="button" data-to-left aria-label="التالي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="hero-foot">
+        <div class="wrap">
+          <div class="tabs">
+            <button class="tab" type="button" data-tab aria-current="true"><span class="tab-in"><img src="/assets/v3/img/art-madari-thumb.webp" alt="" width="240" height="135"><b>مداري</b></span><span class="line"><i></i></span></button>
+            <button class="tab" type="button" data-tab aria-current="false"><span class="tab-in"><img src="/assets/v3/img/art-planets-thumb.webp" alt="" width="240" height="135"><b>مداري بلانتس</b></span><span class="line"><i></i></span></button>
+          </div>
+          <div class="counter" dir="ltr"><b data-count>1</b> <span>/ 2</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="paper screen sec-pad">
       <div class="wrap">
-        <div class="text">
-          <div class="eyebrow">استوديو ألعاب وتطبيقات</div>
+        <div class="studio-head">
           <h1>نجرّب أفكاراً جديدة، ونحوّلها إلى ألعاب</h1>
-          <p class="lead"><span lang="en">Aryolab</span> استوديو مستقل يصنع ألعاباً وتطبيقات للجوال تجمع الناس وتحرّكهم.</p>
-          <a class="btn" href="#games">شوف ألعابنا</a>
+          <p><span lang="en">Aryolab</span> استوديو مستقل يصنع ألعاباً وتطبيقات للجوال تجمع الناس وتحرّكهم.</p>
         </div>
-        <div class="art"><img src="/assets/v2/brand/aryolab-logo-full-dark.svg" alt="شعار Aryolab" width="340" height="340"></div>
-      </div>
-    </section>
-
-    <section id="games" class="wrap games">
-      <h2>ألعابنا</h2>
-
-      <div class="card split">
-        <div class="text">
-          <div><span class="pill now">متوفرة الآن</span></div>
-          <h3>مداري</h3>
-          <p class="line">خطواتك وقودٌ لمدينتك ودولتك في سباقٍ جماعي نحو القمر.</p>
-          <a class="btn-line" href="/madar/">صفحة مداري</a>
-        </div>
-        <div class="phones">
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/madari-2-my-ship-ar-1080.webp" width="1080" height="1920"><img src="/assets/v2/img/madari-2-my-ship-ar.webp" alt="مركبتي في مداري" width="540" height="960" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/madari-1-nest-ar-1080.webp" width="1080" height="1920"><img src="/assets/v2/img/madari-1-nest-ar.webp" alt="العش في مداري" width="540" height="960" loading="lazy"></picture></div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div><span class="pill soon">قريباً</span></div>
-        <h3>مداري بلانتس</h3>
-        <p class="wide">لكل لاعب كوكبه. ابنِ مدينتك وطوّر مبانيها، وأرسل القوافل والرحلات لاستكشاف عوالم جديدة: صحراوية وبركانية وغيرها.</p>
-        <p class="note">اللعبة تحت التطوير، والصور من نسخة تجريبية.</p>
-        <div class="strip">
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-1-gate-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-1-gate.webp" alt="بوابة الكواكب" width="400" height="830" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-2-green-city-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-2-green-city.webp" alt="المدينة الخضراء" width="400" height="830" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-3-desert-city-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-3-desert-city.webp" alt="المدينة الصحراوية" width="400" height="830" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-4-building-guide-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-4-building-guide.webp" alt="دليل البناء" width="400" height="830" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-5-town-hall-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-5-town-hall.webp" alt="لوحة البلدية" width="400" height="830" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-6-city-pulse-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-6-city-pulse.webp" alt="نبض المدينة" width="400" height="830" loading="lazy"></picture></div>
+        <h2 class="h-games" id="games">ألعابنا</h2>
+        <div class="cards">
+          <div class="card">
+            <img class="card-art" src="/assets/v3/img/art-madari-960.webp" srcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w" sizes="(min-width:1280px) 44vw, 92vw" width="2576" height="1449" alt="" loading="lazy">
+            <div class="card-shade"></div>
+            <div class="card-text">
+              <span class="chip">متوفرة الآن</span>
+              <h3 class="card-name">مداري</h3>
+              <p class="card-line">خطواتك وقودٌ لمدينتك ودولتك في سباقٍ جماعي نحو القمر.</p>
+              <a class="btn md" href="/madar/">صفحة مداري</a>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card-art pl" src="/assets/v3/img/art-planets-960.webp" srcset="/assets/v3/img/art-planets-960.webp 960w, /assets/v3/img/art-planets-1440.webp 1440w, /assets/v3/img/art-planets-1920.webp 1920w" sizes="(min-width:1280px) 44vw, 92vw" width="2576" height="1449" alt="" loading="lazy">
+            <div class="card-shade"></div>
+            <div class="card-text">
+              <span class="chip white">قريباً</span>
+              <h3 class="card-name">مداري بلانتس</h3>
+              <p class="card-line">لكل لاعب كوكبه. ابنِ مدينتك واستكشف عوالم جديدة.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="wrap contact">
-      <h2>تواصل معنا</h2>
-      <p>عندك سؤال أو اقتراح أو مشكلة؟ راسلنا.</p>
-      <a class="mail" href="mailto:support@aryolab.com" dir="ltr">support@aryolab.com</a>
+    <section class="shots-area" data-slider aria-label="مداري بلانتس">
+      <div class="wrap">
+        <div class="shots-head">
+          <div class="shots-title"><h2>مداري بلانتس</h2><span class="chip white">قريباً</span></div>
+          <p class="shots-note">اللعبة تحت التطوير، والصور من نسخة تجريبية.</p>
+        </div>
+        <div class="rail">
+          <button class="arrow to-right" type="button" data-to-right aria-label="السابق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="rail-track" data-track tabindex="0">
+            <figure class="shot"><img src="/assets/v3/img/planets-1-gate.webp" srcset="/assets/v3/img/planets-1-gate.webp 400w, /assets/v3/img/planets-1-gate-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="بوابة الكواكب" width="400" height="830" loading="lazy"></figure>
+            <figure class="shot"><img src="/assets/v3/img/planets-2-green-city.webp" srcset="/assets/v3/img/planets-2-green-city.webp 400w, /assets/v3/img/planets-2-green-city-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="المدينة الخضراء" width="400" height="830" loading="lazy"></figure>
+            <figure class="shot"><img src="/assets/v3/img/planets-3-desert-city.webp" srcset="/assets/v3/img/planets-3-desert-city.webp 400w, /assets/v3/img/planets-3-desert-city-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="المدينة الصحراوية" width="400" height="830" loading="lazy"></figure>
+            <figure class="shot"><img src="/assets/v3/img/planets-4-building-guide.webp" srcset="/assets/v3/img/planets-4-building-guide.webp 400w, /assets/v3/img/planets-4-building-guide-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="دليل البناء" width="400" height="830" loading="lazy"></figure>
+            <figure class="shot"><img src="/assets/v3/img/planets-5-town-hall.webp" srcset="/assets/v3/img/planets-5-town-hall.webp 400w, /assets/v3/img/planets-5-town-hall-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="لوحة البلدية" width="400" height="830" loading="lazy"></figure>
+            <figure class="shot"><img src="/assets/v3/img/planets-6-city-pulse.webp" srcset="/assets/v3/img/planets-6-city-pulse.webp 400w, /assets/v3/img/planets-6-city-pulse-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="نبض المدينة" width="400" height="830" loading="lazy"></figure>
+          </div>
+          <button class="arrow to-left" type="button" data-to-left aria-label="التالي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="contact">
+      <div class="wrap">
+        <div class="band-text">
+          <h2>تواصل معنا</h2>
+          <p>عندك سؤال أو اقتراح أو مشكلة؟ راسلنا.</p>
+        </div>
+        <a class="mail" href="mailto:support@aryolab.com" dir="ltr">support@aryolab.com</a>
+      </div>
     </section>
   </main>
 
   <footer class="foot">
     <div class="wrap">
+      <div dir="ltr">© 2026 Aryolab</div>
       <div class="foot-links">
+        <a href="#games">ألعابنا</a>
+        <a href="/madar/">صفحة مداري</a>
         <a href="/madar/privacy/">سياسة الخصوصية</a>
         <a href="/madar/delete-account/">حذف الحساب</a>
+        <a href="/en/" lang="en" hreflang="en">English</a>
       </div>
-      <div dir="ltr">© 2026 Aryolab</div>
     </div>
   </footer>
 </body>

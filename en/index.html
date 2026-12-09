@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>Aryolab — Game &amp; app studio</title>
   <meta name="description" content="Aryolab is an independent studio making mobile games and apps that bring people together and get them moving.">
@@ -11,82 +11,153 @@
   <link rel="alternate" hreflang="ar" href="https://aryolab.com/">
   <link rel="alternate" hreflang="en" href="https://aryolab.com/en/">
   <link rel="alternate" hreflang="x-default" href="https://aryolab.com/">
-  <link rel="icon" type="image/svg+xml" href="/assets/v2/brand/aryolab-icon.svg">
-  <link rel="apple-touch-icon" href="/assets/v2/brand/aryolab-icon-512.png">
-  <link rel="stylesheet" href="/assets/v2/site.css">
+  <link rel="icon" type="image/svg+xml" href="/assets/v3/brand/aryolab-icon.svg">
+  <link rel="apple-touch-icon" href="/assets/v3/brand/aryolab-icon-512.png">
+  <link rel="preload" as="image" type="image/webp" media="(min-width:768px)" imagesrcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/webp" media="(max-width:767px)" imagesrcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" imagesizes="100vw">
+  <link rel="stylesheet" href="/assets/v3/site.css">
+  <script src="/assets/v3/site.js"></script>
 </head>
 <body class="co">
-  <header class="wrap top">
-    <a class="brand" href="/en/" aria-label="Aryolab">
-      <img src="/assets/v2/brand/aryolab-mark-dark.svg" alt="" width="52" height="52">
-      <span class="wordmark">ARYO<span>LAB</span></span>
-    </a>
-    <nav class="nav">
-      <a href="#games">Our games</a>
-      <a href="#contact">Contact</a>
-      <a class="lang" href="/" lang="ar" hreflang="ar">العربية</a>
-    </nav>
+  <header class="bar">
+    <div class="wrap">
+      <div class="bar-start">
+        <a class="brand" href="/en/" aria-label="Aryolab">
+          <img src="/assets/v3/brand/aryolab-mark-dark.svg" alt="" width="54" height="54">
+          <span class="wordmark">ARYO<span>LAB</span></span>
+        </a>
+        <nav>
+          <a href="#games">Our games</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="bar-end">
+        <a class="lang" href="/" lang="ar" hreflang="ar">العربية</a>
+        <a class="btn sm" href="/en/madar/">Madari page</a>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section class="co-hero">
+    <section class="hero" data-slider data-auto aria-roledescription="carousel" aria-label="Our games">
+      <div class="track" data-track>
+        <article class="slide">
+          <picture>
+            <source media="(max-width:767px)" type="image/webp" srcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" sizes="100vw">
+            <img class="slide-art" src="/assets/v3/img/art-madari-1920.webp" srcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" sizes="100vw" width="2576" height="1449" alt="A family walking on a glowing path toward the Moon, with rockets racing above." fetchpriority="high">
+          </picture>
+          <div class="shade"></div>
+          <div class="wrap slide-body">
+            <div class="slide-text">
+              <span class="chip">Available now</span>
+              <p class="giant">Madari</p>
+              <p class="lede">Your steps fuel your city and country in a team race to the Moon</p>
+              <div class="cta"><a class="btn" href="/en/madar/">Madari page</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="slide">
+          <picture>
+            <source media="(max-width:767px)" type="image/webp" srcset="/assets/v3/img/art-planets-phone-640.webp 640w, /assets/v3/img/art-planets-phone-1080.webp 1080w" sizes="100vw">
+            <img class="slide-art p40" src="/assets/v3/img/art-planets-1920.webp" srcset="/assets/v3/img/art-planets-960.webp 960w, /assets/v3/img/art-planets-1440.webp 1440w, /assets/v3/img/art-planets-1920.webp 1920w, /assets/v3/img/art-planets-2576.webp 2576w" sizes="100vw" width="2576" height="1449" alt="A small desert planet with a city on it, with other planets around." loading="lazy" data-late>
+          </picture>
+          <div class="shade"></div>
+          <div class="wrap slide-body">
+            <div class="slide-text">
+              <span class="chip white">Coming soon</span>
+              <p class="giant two">Madari<br>Planets</p>
+              <p class="lede">Every player gets a planet. Build your city, upgrade its buildings, and send caravans and expeditions to explore new worlds: desert, volcanic and more.</p>
+              <p class="note">The game is in development. Screenshots are from a test build.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+      <button class="arrow to-left" type="button" data-to-left aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="arrow to-right" type="button" data-to-right aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="hero-foot">
+        <div class="wrap">
+          <div class="tabs">
+            <button class="tab" type="button" data-tab aria-current="true"><span class="tab-in"><img src="/assets/v3/img/art-madari-thumb.webp" alt="" width="240" height="135"><b>Madari</b></span><span class="line"><i></i></span></button>
+            <button class="tab" type="button" data-tab aria-current="false"><span class="tab-in"><img src="/assets/v3/img/art-planets-thumb.webp" alt="" width="240" height="135"><b>Madari Planets</b></span><span class="line"><i></i></span></button>
+          </div>
+          <div class="counter"><b data-count>1</b> <span>/ 2</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="paper screen sec-pad">
       <div class="wrap">
-        <div class="text">
-          <div class="eyebrow">Game &amp; app studio</div>
+        <div class="studio-head">
           <h1>We try new ideas and turn them into games</h1>
-          <p class="lead">Aryolab is an independent studio making mobile games and apps that bring people together and get them moving.</p>
-          <a class="btn" href="#games">See our games</a>
+          <p>Aryolab is an independent studio making mobile games and apps that bring people together and get them moving.</p>
         </div>
-        <div class="art"><img src="/assets/v2/brand/aryolab-logo-full-dark.svg" alt="Aryolab logo" width="340" height="340"></div>
-      </div>
-    </section>
-
-    <section id="games" class="wrap games">
-      <h2>Our games</h2>
-
-      <div class="card split">
-        <div class="text">
-          <div><span class="pill now">Available now</span></div>
-          <h3>Madari</h3>
-          <p class="line">Your steps fuel your city and country in a team race to the Moon</p>
-          <a class="btn-line" href="/en/madar/">Madari page</a>
-        </div>
-        <div class="phones">
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/madari-2-my-ship-en-1080.webp" width="1080" height="1920"><img src="/assets/v2/img/madari-2-my-ship-en.webp" alt="My ship in Madari" width="540" height="960" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/madari-1-nest-en-1080.webp" width="1080" height="1920"><img src="/assets/v2/img/madari-1-nest-en.webp" alt="The nest in Madari" width="540" height="960" loading="lazy"></picture></div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div><span class="pill soon">Coming soon</span></div>
-        <h3>Madari Planets</h3>
-        <p class="wide">Every player gets a planet. Build your city, upgrade its buildings, and send caravans and expeditions to explore new worlds: desert, volcanic and more.</p>
-        <p class="note">The game is in development. Screenshots are from a test build.</p>
-        <div class="strip">
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-1-gate-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-1-gate.webp" alt="Planet gate" width="400" height="830" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-2-green-city-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-2-green-city.webp" alt="The green city" width="400" height="830" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-3-desert-city-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-3-desert-city.webp" alt="The desert city" width="400" height="830" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-4-building-guide-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-4-building-guide.webp" alt="Building guide" width="400" height="830" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-5-town-hall-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-5-town-hall.webp" alt="Town hall panel" width="400" height="830" loading="lazy"></picture></div>
-          <div class="phone"><picture><source media="(min-width:1921px)" srcset="/assets/v2/img/planets-6-city-pulse-800.webp" width="800" height="1661"><img src="/assets/v2/img/planets-6-city-pulse.webp" alt="City pulse" width="400" height="830" loading="lazy"></picture></div>
+        <h2 class="h-games" id="games">Our games</h2>
+        <div class="cards">
+          <div class="card">
+            <img class="card-art" src="/assets/v3/img/art-madari-960.webp" srcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w" sizes="(min-width:1280px) 44vw, 92vw" width="2576" height="1449" alt="" loading="lazy">
+            <div class="card-shade"></div>
+            <div class="card-text">
+              <span class="chip">Available now</span>
+              <h3 class="card-name">Madari</h3>
+              <p class="card-line">Your steps fuel your city and country in a team race to the Moon</p>
+              <a class="btn md" href="/en/madar/">Madari page</a>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card-art pl" src="/assets/v3/img/art-planets-960.webp" srcset="/assets/v3/img/art-planets-960.webp 960w, /assets/v3/img/art-planets-1440.webp 1440w, /assets/v3/img/art-planets-1920.webp 1920w" sizes="(min-width:1280px) 44vw, 92vw" width="2576" height="1449" alt="" loading="lazy">
+            <div class="card-shade"></div>
+            <div class="card-text">
+              <span class="chip white">Coming soon</span>
+              <h3 class="card-name">Madari Planets</h3>
+              <p class="card-line">Every player gets a planet. Build your city, upgrade its buildings, and send caravans and expeditions to explore new worlds: desert, volcanic and more.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="wrap contact">
-      <h2>Contact us</h2>
-      <p>Got a question, an idea or a problem? Write to us.</p>
-      <a class="mail" href="mailto:support@aryolab.com">support@aryolab.com</a>
+    <section class="shots-area" data-slider aria-label="Madari Planets">
+      <div class="wrap">
+        <div class="shots-head">
+          <div class="shots-title"><h2>Madari Planets</h2><span class="chip white">Coming soon</span></div>
+          <p class="shots-note">The game is in development. Screenshots are from a test build.</p>
+        </div>
+        <div class="rail">
+          <button class="arrow to-left" type="button" data-to-left aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="rail-track" data-track tabindex="0">
+            <figure class="shot"><img src="/assets/v3/img/planets-1-gate.webp" srcset="/assets/v3/img/planets-1-gate.webp 400w, /assets/v3/img/planets-1-gate-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="Planet gate" width="400" height="830" loading="lazy"></figure>
+            <figure class="shot"><img src="/assets/v3/img/planets-2-green-city.webp" srcset="/assets/v3/img/planets-2-green-city.webp 400w, /assets/v3/img/planets-2-green-city-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="The green city" width="400" height="830" loading="lazy"></figure>
+            <figure class="shot"><img src="/assets/v3/img/planets-3-desert-city.webp" srcset="/assets/v3/img/planets-3-desert-city.webp 400w, /assets/v3/img/planets-3-desert-city-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="The desert city" width="400" height="830" loading="lazy"></figure>
+            <figure class="shot"><img src="/assets/v3/img/planets-4-building-guide.webp" srcset="/assets/v3/img/planets-4-building-guide.webp 400w, /assets/v3/img/planets-4-building-guide-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="Building guide" width="400" height="830" loading="lazy"></figure>
+            <figure class="shot"><img src="/assets/v3/img/planets-5-town-hall.webp" srcset="/assets/v3/img/planets-5-town-hall.webp 400w, /assets/v3/img/planets-5-town-hall-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="Town hall panel" width="400" height="830" loading="lazy"></figure>
+            <figure class="shot"><img src="/assets/v3/img/planets-6-city-pulse.webp" srcset="/assets/v3/img/planets-6-city-pulse.webp 400w, /assets/v3/img/planets-6-city-pulse-800.webp 800w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="City pulse" width="400" height="830" loading="lazy"></figure>
+          </div>
+          <button class="arrow to-right" type="button" data-to-right aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="contact">
+      <div class="wrap">
+        <div class="band-text">
+          <h2>Contact us</h2>
+          <p>Got a question, an idea or a problem? Write to us.</p>
+        </div>
+        <a class="mail" href="mailto:support@aryolab.com">support@aryolab.com</a>
+      </div>
     </section>
   </main>
 
   <footer class="foot">
     <div class="wrap">
+      <div>© 2026 Aryolab</div>
       <div class="foot-links">
+        <a href="#games">Our games</a>
+        <a href="/en/madar/">Madari page</a>
         <a href="/madar/privacy/#en">Privacy policy</a>
         <a href="/madar/delete-account/#en">Delete account</a>
+        <a href="/" lang="ar" hreflang="ar">العربية</a>
       </div>
-      <div>© 2026 Aryolab</div>
     </div>
   </footer>
 </body>

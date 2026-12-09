@@ -87,9 +87,8 @@ h1,h2,h3,p,figure{margin:0}
 .store-soon{border:1px solid #3A4A66;color:#A9B6C8;font-size:18px;padding:14px 28px;border-radius:14px;display:inline-block}
 .md .free{font-size:15px;color:#A9B6C8}
 .md-hero .device{flex:1 1 300px;display:flex;justify-content:center;position:relative}
-.moon{position:absolute;top:-10px;inset-inline-start:6%;width:120px;height:120px;border-radius:50%;background:#D9DEE6;box-shadow:0 0 60px rgba(125,211,245,0.35)}
 .frame{width:290px;max-width:100%;padding:12px;border-radius:40px;background:#131C2E;border:1px solid #24324A;position:relative}
-.frame img{display:block;width:100%;height:auto;aspect-ratio:9/19;object-fit:cover;object-position:top;border-radius:30px}
+.frame img{display:block;width:100%;height:auto;border-radius:30px}
 .band{background:#0F1829;border-top:1px solid #1C2940;border-bottom:1px solid #1C2940}
 .sec{padding-block:64px;display:flex;flex-direction:column;gap:32px}
 .md h2{font-size:32px;font-weight:700}

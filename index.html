@@ -3,51 +3,91 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <title>Aryolab — مداري</title>
-  <meta name="description" content="Aryolab — صانعو مداري، لعبة مشي اجتماعية. The makers of Madari, a social walking game.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23f4f7ff'/%3E%3Ccircle cx='38' cy='27' r='15' fill='%230b1020'/%3E%3Ccircle cx='48' cy='16' r='3' fill='%234de1ff'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="assets/site.css">
+  <title>Aryolab — استوديو ألعاب وتطبيقات</title>
+  <meta name="description" content="Aryolab استوديو مستقل يصنع ألعاباً وتطبيقات للجوال تجمع الناس وتحرّكهم.">
+  <link rel="canonical" href="https://aryolab.com/">
+  <link rel="alternate" hreflang="ar" href="https://aryolab.com/">
+  <link rel="alternate" hreflang="en" href="https://aryolab.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://aryolab.com/">
+  <link rel="icon" type="image/svg+xml" href="/assets/v2/brand/aryolab-icon.svg">
+  <link rel="apple-touch-icon" href="/assets/v2/brand/aryolab-icon-512.png">
+  <link rel="stylesheet" href="/assets/v2/site.css">
 </head>
-<body>
-  <div class="page">
-    <header class="top">
-      <a class="brand" href="./" lang="en" dir="ltr">Aryo<span>lab</span></a>
-      <a class="lang-jump" href="#en" lang="en">English</a>
-    </header>
+<body class="co">
+  <header class="wrap top">
+    <a class="brand" href="/" dir="ltr" aria-label="Aryolab">
+      <img src="/assets/v2/brand/aryolab-mark-dark.svg" alt="" width="52" height="52">
+      <span class="wordmark" lang="en">ARYO<span>LAB</span></span>
+    </a>
+    <nav class="nav">
+      <a href="#games">ألعابنا</a>
+      <a href="#contact">تواصل معنا</a>
+      <a class="lang" id="en" href="/en/" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
 
-    <main>
-      <article>
-        <h1><span lang="en">Aryolab</span></h1>
-        <p class="lead">نصنع <strong>مداري</strong> — لعبة مشي اجتماعية: خطواتك وقودٌ لرحلة مدينتك ودولتك نحو القمر.</p>
+  <main>
+    <section class="co-hero">
+      <div class="wrap">
+        <div class="text">
+          <div class="eyebrow">استوديو ألعاب وتطبيقات</div>
+          <h1>نجرّب أفكاراً جديدة، ونحوّلها إلى ألعاب</h1>
+          <p class="lead"><span lang="en">Aryolab</span> استوديو مستقل يصنع ألعاباً وتطبيقات للجوال تجمع الناس وتحرّكهم.</p>
+          <a class="btn" href="#games">شوف ألعابنا</a>
+        </div>
+        <div class="art"><img src="/assets/v2/brand/aryolab-logo-full-dark.svg" alt="شعار Aryolab" width="340" height="340"></div>
+      </div>
+    </section>
 
-        <ul class="links">
-          <li><a href="madar/privacy/">سياسة خصوصية مداري<small>ما نجمعه، وأين يُخزَّن، وحقوقك</small></a></li>
-          <li><a href="madar/delete-account/">حذف حساب مداري<small>كيف تحذف حسابك وبياناتك</small></a></li>
-        </ul>
+    <section id="games" class="wrap games">
+      <h2>ألعابنا</h2>
 
-        <p>للتواصل: <a class="mail" href="mailto:support@aryolab.com">support@aryolab.com</a></p>
-      </article>
+      <div class="card split">
+        <div class="text">
+          <div><span class="pill now">متوفرة الآن</span></div>
+          <h3>مداري</h3>
+          <p class="line">خطواتك وقودٌ لمدينتك ودولتك في سباقٍ جماعي نحو القمر.</p>
+          <a class="btn-line" href="/madar/">صفحة مداري</a>
+        </div>
+        <div class="phones">
+          <div class="phone"><img src="/assets/v2/img/madari-2-my-ship-ar.webp" alt="مركبتي في مداري" width="540" height="960" loading="lazy"></div>
+          <div class="phone"><img src="/assets/v2/img/madari-1-nest-ar.webp" alt="العش في مداري" width="540" height="960" loading="lazy"></div>
+        </div>
+      </div>
 
-      <hr class="divider">
+      <div class="card">
+        <div><span class="pill soon">قريباً</span></div>
+        <h3>مداري بلانتس</h3>
+        <p class="wide">لكل لاعب كوكبه. ابنِ مدينتك وطوّر مبانيها، وأرسل القوافل والرحلات لاستكشاف عوالم جديدة: صحراوية وبركانية وغيرها.</p>
+        <p class="note">اللعبة تحت التطوير، والصور من نسخة تجريبية.</p>
+        <div class="strip">
+          <div class="phone"><img src="/assets/v2/img/planets-1-gate.webp" alt="بوابة الكواكب" width="400" height="830" loading="lazy"></div>
+          <div class="phone"><img src="/assets/v2/img/planets-2-green-city.webp" alt="المدينة الخضراء" width="400" height="830" loading="lazy"></div>
+          <div class="phone"><img src="/assets/v2/img/planets-3-desert-city.webp" alt="المدينة الصحراوية" width="400" height="830" loading="lazy"></div>
+          <div class="phone"><img src="/assets/v2/img/planets-4-building-guide.webp" alt="دليل البناء" width="400" height="830" loading="lazy"></div>
+          <div class="phone"><img src="/assets/v2/img/planets-5-town-hall.webp" alt="لوحة البلدية" width="400" height="830" loading="lazy"></div>
+          <div class="phone"><img src="/assets/v2/img/planets-6-city-pulse.webp" alt="نبض المدينة" width="400" height="830" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
 
-      <article id="en" class="en" lang="en" dir="ltr">
-        <h1>Aryolab</h1>
-        <p class="lead">We make <strong>Madari</strong> — a social walking game where your steps fuel your city's and country's journey to the Moon.</p>
+    <section id="contact" class="wrap contact">
+      <h2>تواصل معنا</h2>
+      <p>عندك سؤال أو اقتراح أو مشكلة؟ راسلنا.</p>
+      <a class="mail" href="mailto:support@aryolab.com" dir="ltr">support@aryolab.com</a>
+    </section>
+  </main>
 
-        <ul class="links">
-          <li><a href="madar/privacy/#en">Madari privacy policy<small>What we collect, where it is stored, your rights</small></a></li>
-          <li><a href="madar/delete-account/#en">Delete your Madari account<small>How to delete your account and data</small></a></li>
-        </ul>
-
-        <p>Contact: <a href="mailto:support@aryolab.com">support@aryolab.com</a></p>
-      </article>
-    </main>
-
-    <footer class="foot">
-      <p>© ٢٠٢٦ <span lang="en">Aryolab</span></p>
-    </footer>
-  </div>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-links">
+        <a href="/madar/privacy/">سياسة الخصوصية</a>
+        <a href="/madar/delete-account/">حذف الحساب</a>
+      </div>
+      <div dir="ltr">© 2026 Aryolab</div>
+    </div>
+  </footer>
 </body>
 </html>

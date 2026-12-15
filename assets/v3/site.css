@@ -138,6 +138,10 @@ a{color:inherit}
 .mail{font-family:'Exo 2',sans-serif;font-weight:800;font-size:2.75rem;line-height:1.4;color:#0A0A12;text-decoration:underline;text-decoration-thickness:.3125rem;text-underline-offset:.625rem}
 .band.go .wrap{padding-block:3.5rem}
 .band.go h2{font-size:4.25rem}
+/* Madari store buttons: both stores at the top on wide screens, one «حمّل» to the hero buttons on phones */
+.go-actions{display:flex;flex-wrap:wrap;gap:1rem}
+.get-top{display:none}
+@media (max-width:1099px){.bar-end .store-top{display:none}.bar-end .get-top{display:inline-block}}
 
 .foot{background:#05050B}
 .foot .wrap{padding-block:1.625rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 2rem;font-size:1.0625rem;color:#C9C9D6}

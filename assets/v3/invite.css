@@ -1,0 +1,14 @@
+/* aryolab.com/madar/i/ — the Madari invite page (86, 17 Dec 2026). */
+.invite{min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0A0A12}
+.invite-card{width:100%;max-width:30rem;padding:2rem 1.25rem 3rem;text-align:center}
+.invite-card .brand{display:inline-flex;align-items:center;gap:.5rem;color:#fff;text-decoration:none;margin-bottom:1.5rem}
+.invite-card h1{font-size:2.25rem;font-weight:900;margin:0 0 .5rem}
+.invite-card .lede{font-size:1.125rem;color:#DCE2F5;margin:0 auto 1.75rem}
+.invite-code{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:1rem;padding:1.25rem 1rem 1rem;margin-bottom:1.75rem}
+.invite-code .label{margin:0;color:#9AA6C8;font-size:1rem}
+.invite-code .code{margin:.25rem 0 1rem;font-size:2.5rem;font-weight:800;letter-spacing:.3rem;font-family:ui-monospace,Menlo,Consolas,monospace}
+.invite-code .copied{margin:.75rem 0 0;color:#4DE1FF;font-weight:700}
+.invite-code .hint{margin:.75rem 0 0;color:#C8D0E8;font-size:1rem}
+.invite .stores{display:flex;flex-direction:column;gap:.75rem;align-items:stretch}
+.invite .stores .btn.dark{background:#FFD23F;color:#0A0A12;font-size:1.25rem;padding:.9rem 1.5rem}
+[hidden]{display:none !important}

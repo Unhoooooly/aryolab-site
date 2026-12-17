@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["A3N4W9S58L.com.aryolab.madar"],
+        "components": [
+          { "/": "/madar/i/*", "comment": "Madari invite page only; privacy, terms and delete-account stay web pages" }
+        ]
+      }
+    ]
+  }
+}

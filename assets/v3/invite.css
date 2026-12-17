@@ -2,6 +2,9 @@
 .invite{min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0A0A12}
 .invite-card{width:100%;max-width:30rem;padding:2rem 1.25rem 3rem;text-align:center}
 .invite-card .brand{display:inline-flex;align-items:center;gap:.5rem;color:#fff;text-decoration:none;margin-bottom:1.5rem}
+.invite-card .app-id{display:flex;flex-direction:column;align-items:center;gap:.5rem;margin:0 0 1.25rem}
+.invite-card .app-icon{display:block;width:96px;height:96px;border-radius:22px;box-shadow:0 8px 28px rgba(77,225,255,.18)}
+.invite-card .app-name{margin:0;font-size:1.5rem;font-weight:800;color:#fff}
 .invite-card h1{font-size:2.25rem;font-weight:900;margin:0 0 .5rem}
 .invite-card .lede{font-size:1.125rem;color:#DCE2F5;margin:0 auto 1.75rem}
 .invite-code{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:1rem;padding:1.25rem 1rem 1rem;margin-bottom:1.75rem}

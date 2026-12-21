@@ -184,8 +184,15 @@ html[data-os=android] .store-gp{order:-1}
   .bar.show-m{display:flex!important}
   .sec{padding-top:96px;padding-bottom:96px}
   .big{font-size:60px}.dsp{font-size:48px}.hero h1{font-size:48px}.h2{font-size:34px}.lead{font-size:18px}
-  .hero .art,.how .art,.journey .art{object-position:center top}
+  .how .art,.journey .art{object-position:center top}
   .hero .wrap{padding-bottom:72px}
+  /* phone hero (Adel, 21 Dec 21:01: too dark): the empty sky of jeddah_night_9x16_b is cut so the Moon, the lights and
+     the family fill the top of the screen; the scrim is light there and dark from where the text starts (measured on the
+     rendered page: every hero line at least 6:1 at 390 wide, Arabic and English) */
+  .hero .art{top:-70vw;height:205vw;object-position:32% top}
+  .hero .shade-d{display:none}
+  .hero .shade-m{background:linear-gradient(180deg,rgba(5,6,15,.35) 0px,rgba(5,6,15,.05) 90px,rgba(5,6,15,.1) 280px,rgba(5,6,15,.8) 375px,rgba(5,6,15,.92) 460px,#05060F 560px)}
+  .hero-copy{text-shadow:0 1px 14px rgba(5,6,15,.85),0 0 4px rgba(5,6,15,.6)}
   .top .wrap{height:72px}
   .stores{gap:10px}
   .store img,.store-gp img{height:48px}

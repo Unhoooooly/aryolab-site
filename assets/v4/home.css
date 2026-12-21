@@ -9,6 +9,17 @@
   [dir=ltr] .slide.jn .slide-text{margin-inline-start:auto}
   [dir=ltr] .slide.jn .shade{background:linear-gradient(270deg,rgba(6,8,24,.95) 0%,rgba(6,8,24,.86) 30%,rgba(6,8,24,0) 54%),linear-gradient(180deg,rgba(6,8,24,0) 70%,rgba(6,8,24,.85) 100%)}
 }
+/* the Madari card in «ألعابنا» (v4.1, Adel 21 Dec 21:35): the same art, never mirrored; the family and the lights on the
+   left, the text on the right on both pages */
+[dir=ltr] .card-art.jn{transform:none}
+.card-art.jn{object-position:20% 50%}
+[dir=ltr] .card.jn .card-text{inset-inline-start:auto;inset-inline-end:2.75rem}
+[dir=ltr] .card.jn .card-shade{background:linear-gradient(270deg,rgba(6,8,24,.94) 0%,rgba(6,8,24,.8) 36%,rgba(6,8,24,0) 66%)}
+@media (max-width:767px){
+  [dir=ltr] .card.jn .card-text{inset-inline-end:1.5rem}
+  [dir=ltr] .card.jn .card-shade{background:linear-gradient(270deg,rgba(6,8,24,.96) 0%,rgba(6,8,24,.86) 50%,rgba(6,8,24,.15) 100%)}
+}
+
 /* phones: the picture band shows the Moon, the lights and the family (the crop of /madar/ on phones) */
 @media (max-width:767px){
   .slide-art.jn{object-position:32% 72%}

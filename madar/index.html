@@ -2,122 +2,252 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://jadjquinxcoqqgludnzd.supabase.co; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <title>مداري — لعبة مشي اجتماعية</title>
-  <meta name="description" content="خطواتك وقودٌ لمدينتك ودولتك في سباقٍ جماعي نحو القمر.">
+  <meta name="theme-color" content="#05060F">
+  <title>مداري: لعبة مشي مجانية</title>
+  <meta name="description" content="لعبة مشي مجانية. كل خطوة تمشيها تقرّب مدينتك ودولتك من القمر، مع عائلتك وأصحابك وأهل مدينتك.">
   <link rel="canonical" href="https://aryolab.com/madar/">
   <link rel="alternate" hreflang="ar" href="https://aryolab.com/madar/">
   <link rel="alternate" hreflang="en" href="https://aryolab.com/en/madar/">
   <link rel="alternate" hreflang="x-default" href="https://aryolab.com/madar/">
   <link rel="icon" type="image/svg+xml" href="/assets/v3/brand/aryolab-icon.svg">
   <link rel="apple-touch-icon" href="/assets/v3/brand/aryolab-icon-512.png">
-  <link rel="preload" as="image" type="image/webp" media="(min-width:768px)" imagesrcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" imagesizes="100vw">
-  <link rel="preload" as="image" type="image/webp" media="(max-width:767px)" imagesrcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" imagesizes="100vw">
-  <link rel="stylesheet" href="/assets/v3/site.css">
-  <script src="/assets/v3/site.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aryolab">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://aryolab.com/madar/">
+  <meta property="og:title" content="مداري: لعبة مشي مجانية">
+  <meta property="og:description" content="كل خطوة تمشيها تقرّب مدينتك ودولتك من القمر، مع عائلتك وأصحابك وأهل مدينتك.">
+  <meta property="og:image" content="https://aryolab.com/assets/v4/og-ar.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="عائلة تمشي ليلاً على كورنيش جدة والقمر فوق البحر، ومكتوب: مداري: لعبة مشي مجانية">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="مداري: لعبة مشي مجانية">
+  <meta name="twitter:description" content="كل خطوة تمشيها تقرّب مدينتك ودولتك من القمر، مع عائلتك وأصحابك وأهل مدينتك.">
+  <meta name="twitter:image" content="https://aryolab.com/assets/v4/og-ar.jpg">
+  <meta name="twitter:image:alt" content="عائلة تمشي ليلاً على كورنيش جدة والقمر فوق البحر، ومكتوب: مداري: لعبة مشي مجانية">
+  <link rel="preload" href="/assets/v3/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/v4/madar.css">
+  <script src="/assets/v4/go.js"></script>
+  <script src="/assets/v4/madar.js" defer></script>
 </head>
-<body class="md">
-  <header class="bar">
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+  <header class="top">
     <div class="wrap">
-      <div class="bar-start">
-        <a class="brand" href="/" dir="ltr" aria-label="Aryolab">
-          <img src="/assets/v3/brand/aryolab-mark-dark.svg" alt="" width="54" height="54">
-          <span class="wordmark" lang="en">ARYO<span>LAB</span></span>
-        </a>
-        <nav>
+      <div class="top-start">
+        <a class="brand" href="/" dir="ltr" lang="en" aria-label="Aryolab">ARYOLAB</a>
+        <nav class="nav hide-m" aria-label="أقسام الصفحة">
           <a href="#how">كيف تلعب</a>
-          <a href="#features">ماذا تجد</a>
-          <a href="#shots">من داخل اللعبة</a>
+          <a href="#journey">الرحلة</a>
+          <a href="#inside">من داخل اللعبة</a>
+          <a href="#live">البث المباشر</a>
         </nav>
       </div>
-      <div class="bar-end">
-        <a class="lang" href="/en/madar/" lang="en" hreflang="en">English</a>
-        <a class="btn sm store-top" href="https://apps.apple.com/sa/app/id6785219045" rel="noopener">حمّل من <span lang="en">App Store</span></a>
-        <a class="btn sm store-top" href="https://play.google.com/store/apps/details?id=com.aryolab.madar" rel="noopener">حمّل من <span lang="en">Google Play</span></a>
-        <a class="btn sm get-top" href="#get">حمّل</a>
+      <div class="top-end">
+        <a class="lang" href="/en/madar/" lang="en" hreflang="en" dir="ltr">English</a>
+        <a class="btn-y" href="#get">حمّل مجاناً</a>
       </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="track">
-        <div class="slide">
-          <picture>
-            <source media="(max-width:767px)" type="image/webp" srcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" sizes="100vw">
-            <img class="slide-art" src="/assets/v3/img/art-madari-1920.webp" srcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" sizes="100vw" width="2576" height="1449" alt="عائلة تمشي على مسار مضيء نحو القمر، وصواريخ تتسابق فوقهم" fetchpriority="high">
-          </picture>
-          <div class="shade"></div>
-          <div class="wrap slide-body">
-            <div class="slide-text">
-              <span class="chip">لعبة مشي اجتماعية</span>
-              <p class="giant">مداري</p>
-              <h1>خطواتك وقودٌ لمدينتك ودولتك في سباقٍ جماعي نحو القمر</h1>
-              <p class="lede">كل خطوة تمشيها تدفع مدينتك ودولتك أقرب إلى القمر، في سباق جماعي مع دول الخليج. لا تمشي وحدك: تمشي مع فريقك، ومع مدينتك، ومع كل من يشاركك الطريق.</p>
-              <div class="actions" id="get">
-                <a class="btn" href="https://apps.apple.com/sa/app/id6785219045" rel="noopener">حمّل من <span lang="en">App Store</span></a>
-                <a class="btn" href="https://play.google.com/store/apps/details?id=com.aryolab.madar" rel="noopener">حمّل من <span lang="en">Google Play</span></a>
-              </div>
-              <p class="free">التحميل مجاني. بالعربية والإنجليزية.</p>
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="art-wrap">
+        <picture>
+          <source media="(max-width:760px)" type="image/avif" srcset="/assets/v4/img/hero-m-720.avif 720w, /assets/v4/img/hero-m-1080.avif 1080w" sizes="100vw">
+          <source media="(max-width:760px)" type="image/webp" srcset="/assets/v4/img/hero-m-720.webp 720w, /assets/v4/img/hero-m-1080.webp 1080w" sizes="100vw">
+          <source type="image/avif" srcset="/assets/v4/img/hero-d-1280.avif 1280w, /assets/v4/img/hero-d-1920.avif 1920w, /assets/v4/img/hero-d-2560.avif 2560w" sizes="100vw">
+          <source type="image/webp" srcset="/assets/v4/img/hero-d-1280.webp 1280w, /assets/v4/img/hero-d-1920.webp 1920w, /assets/v4/img/hero-d-2560.webp 2560w" sizes="100vw">
+          <img class="art" src="/assets/v4/img/hero-d-1920.webp" width="1920" height="1051" alt="عائلة تمشي ليلاً على كورنيش جدة، والقمر كبير فوق البحر" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="shade shade-m show-m"></div>
+      <div class="shade shade-d"></div>
+      <div class="wrap">
+        <div class="hero-copy">
+          <div class="live-line">
+            <span class="pill"><span class="dot"></span>مباشر</span>
+            <span class="k">لاعبو مداري مشوا حتى الحين</span>
+          </div>
+          <div class="big num" id="total" dir="ltr">…</div>
+          <p class="big-sub">خطوة منذ إطلاق مداري في 12 ديسمبر. تتحدث كل 15 ثانية.</p>
+          <h1>مداري</h1>
+          <p class="lead">لعبة مشي مجانية. كل خطوة تمشيها تقرّب مدينتك ودولتك من القمر، مع عائلتك وأصحابك وأهل مدينتك.</p>
+          <div class="stores">
+            <a class="store store-as" href="https://apps.apple.com/sa/app/id6785219045" rel="noopener"><img src="/assets/v4/badges/app-store-ar.svg" width="168" height="56" alt="حمّل مداري من App Store"></a>
+            <a class="store store-gp" href="https://play.google.com/store/apps/details?id=com.aryolab.madar" rel="noopener"><img src="/assets/v4/badges/google-play-ar.png" width="188" height="56" alt="حمّل مداري من Google Play"></a>
+          </div>
+          <p class="fine">مجانية بالكامل · بالعربي والإنجليزي · آيفون وأندرويد</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec countries" aria-labelledby="c-h">
+      <div class="wrap">
+        <div class="eyebrow">قبل ما تبدأ</div>
+        <h2 class="h2" id="c-h">وش دولتك؟</h2>
+        <p class="sub">اختر علمك وشوف وين وصلت دولتك. كل لاعب جديد يقرّبها أكثر.</p>
+        <div class="flags">
+          <button class="tile" type="button" data-c="sa" aria-pressed="true" aria-controls="picked"><img src="/assets/v4/flags/sa.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">السعودية</span><span class="p">…</span></span></button>
+          <button class="tile" type="button" data-c="ae" aria-pressed="false" aria-controls="picked"><img src="/assets/v4/flags/ae.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">الإمارات</span><span class="p">…</span></span></button>
+          <button class="tile" type="button" data-c="kw" aria-pressed="false" aria-controls="picked"><img src="/assets/v4/flags/kw.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">الكويت</span><span class="p">…</span></span></button>
+          <button class="tile" type="button" data-c="qa" aria-pressed="false" aria-controls="picked"><img src="/assets/v4/flags/qa.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">قطر</span><span class="p">…</span></span></button>
+          <button class="tile" type="button" data-c="bh" aria-pressed="false" aria-controls="picked"><img src="/assets/v4/flags/bh.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">البحرين</span><span class="p">…</span></span></button>
+          <button class="tile" type="button" data-c="om" aria-pressed="false" aria-controls="picked"><img src="/assets/v4/flags/om.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">عُمان</span><span class="p">…</span></span></button>
+        </div>
+        <div class="picked" id="picked">
+          <div>
+            <div class="t" id="pk-t">السعودية تحتاجك</div>
+            <div class="l num" id="pk-l">…</div>
+          </div>
+          <a class="btn-y" id="pk-cta" href="#get">انضم لطاقم السعودية</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec how" id="how" aria-labelledby="how-h">
+      <div class="art-wrap">
+        <picture>
+          <source media="(max-width:760px)" type="image/avif" srcset="/assets/v4/img/clouds-m-720.avif 720w, /assets/v4/img/clouds-m-1080.avif 1080w" sizes="100vw">
+          <source media="(max-width:760px)" type="image/webp" srcset="/assets/v4/img/clouds-m-720.webp 720w, /assets/v4/img/clouds-m-1080.webp 1080w" sizes="100vw">
+          <source type="image/avif" srcset="/assets/v4/img/clouds-d-1280.avif 1280w, /assets/v4/img/clouds-d-1920.avif 1920w, /assets/v4/img/clouds-d-2560.avif 2560w" sizes="100vw">
+          <source type="image/webp" srcset="/assets/v4/img/clouds-d-1280.webp 1280w, /assets/v4/img/clouds-d-1920.webp 1920w, /assets/v4/img/clouds-d-2560.webp 2560w" sizes="100vw">
+          <img class="art" src="/assets/v4/img/clouds-d-1920.webp" width="1920" height="1051" alt="" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="shade shade-m show-m"></div>
+      <div class="shade shade-d"></div>
+      <div class="wrap">
+        <div class="how-copy">
+          <div class="eyebrow">المحطة 1 · السماء</div>
+          <h2 class="dsp" id="how-h">كيف تلعب</h2>
+          <ol class="steps">
+            <li><div class="n num" aria-hidden="true">1</div><div><h3>امشِ</h3><p>افتح مداري وامشِ كعادتك. جوالك أو ساعتك يعدّ خطواتك، واللعبة تحوّلها إلى مسافة.</p></div></li>
+            <li><div class="n num" aria-hidden="true">2</div><div><h3>انضم لفريق</h3><p>كوّن فريقاً مع عائلتك وأصدقائك، وشجّعوا بعضكم كل يوم.</p></div></li>
+            <li><div class="n num" aria-hidden="true">3</div><div><h3>ادفع دولتك نحو القمر</h3><p>كيلومتراتك تُضاف لرصيد مدينتك ودولتك، وتتابع ترتيبها لحظة بلحظة.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec journey" id="journey" aria-labelledby="j-h">
+      <div class="art-wrap">
+        <picture>
+          <source media="(max-width:760px)" type="image/avif" srcset="/assets/v4/img/orbit-m-720.avif 720w, /assets/v4/img/orbit-m-1080.avif 1080w" sizes="100vw">
+          <source media="(max-width:760px)" type="image/webp" srcset="/assets/v4/img/orbit-m-720.webp 720w, /assets/v4/img/orbit-m-1080.webp 1080w" sizes="100vw">
+          <source type="image/avif" srcset="/assets/v4/img/orbit-d-1280.avif 1280w, /assets/v4/img/orbit-d-1920.avif 1920w, /assets/v4/img/orbit-d-2560.avif 2560w" sizes="100vw">
+          <source type="image/webp" srcset="/assets/v4/img/orbit-d-1280.webp 1280w, /assets/v4/img/orbit-d-1920.webp 1920w, /assets/v4/img/orbit-d-2560.webp 2560w" sizes="100vw">
+          <img class="art art-d" src="/assets/v4/img/orbit-d-1920.webp" width="1920" height="1051" alt="" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="shade shade-j"></div>
+      <div class="wrap">
+        <div class="eyebrow">المحطة 2 · المدار</div>
+        <h2 class="dsp" id="j-h">رحلة لاعبي مداري</h2>
+        <p class="sub">مشينا من جدة، ونمر على مدن الخليج وحدة وحدة. والقمر آخر محطة.</p>
+        <div class="trip">
+          <div class="track" aria-hidden="true">
+            <div class="rail"><div class="fill" id="fill"></div></div>
+            <div class="stop"><i><b></b></i><span>جدة</span></div>
+            <div class="stop"><i><b></b></i><span>الرياض</span></div>
+            <div class="stop"><i><b></b></i><span>الكويت</span></div>
+            <div class="stop"><i><b></b></i><span>المنامة</span></div>
+            <div class="stop"><i><b></b></i><span>الدوحة</span></div>
+            <div class="stop"><i><b></b></i><span>أبوظبي</span></div>
+            <div class="stop"><i><b></b></i><span>مسقط</span></div>
+            <div class="stop moon keep"><i><b></b></i><span>القمر<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="#FFD23F"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="#FFD23F" stroke-width="3" stroke-linecap="round"/></svg></span></div>
+          </div>
+          <p class="sr">المحطات: جدة، الرياض، الكويت، المنامة، الدوحة، أبوظبي، مسقط، ثم القمر آخر محطة، وهو مقفل للحين.</p>
+          <div class="trip-now">
+            <div class="a" id="trip-a">وصلنا: …</div>
+            <div class="b num" id="trip-b"></div>
+          </div>
+        </div>
+
+        <div class="inside" id="inside">
+          <div class="phone">
+            <picture id="shot">
+              <source type="image/avif" srcset="/assets/v4/img/screen-team-ar-300.avif 300w, /assets/v4/img/screen-team-ar-600.avif 600w, /assets/v4/img/screen-team-ar-900.avif 900w" sizes="300px">
+              <source type="image/webp" srcset="/assets/v4/img/screen-team-ar-300.webp 300w, /assets/v4/img/screen-team-ar-600.webp 600w, /assets/v4/img/screen-team-ar-900.webp 900w" sizes="300px">
+              <img src="/assets/v4/img/screen-team-ar-600.webp" srcset="/assets/v4/img/screen-team-ar-300.webp 300w, /assets/v4/img/screen-team-ar-600.webp 600w, /assets/v4/img/screen-team-ar-900.webp 900w" sizes="300px" width="300" height="652" alt="شاشة الفرق في مداري" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="inside-copy">
+            <div class="eyebrow">من داخل اللعبة</div>
+            <h2 class="h2">أكثر من مجرد خطوات</h2>
+            <div class="chips" role="tablist" aria-label="ميزات مداري">
+              <button class="chip" type="button" role="tab" id="tab-team" aria-controls="feat-panel" aria-selected="true" data-k="team" data-alt="شاشة الفرق في مداري" data-text="كوّن فريقاً مع عائلتك وأصدقائك، وشجّعوا بعضكم كل يوم.">الفرق</button>
+              <button class="chip" type="button" role="tab" id="tab-duels" aria-controls="feat-panel" aria-selected="false" tabindex="-1" data-k="duels" data-alt="شاشة المبارزات في مداري" data-text="تحدَّ لاعباً آخر وجهاً لوجه، أو ادخل مع فريقك في مبارزة 3 ضد 3 أو فريق ضد فريق.">المبارزات</button>
+              <button class="chip" type="button" role="tab" id="tab-pet" aria-controls="feat-panel" aria-selected="false" tabindex="-1" data-k="pet" data-alt="شاشة الرفيق في مداري" data-text="بيضة تفقس بخطواتك، ومخلوق يكبر معك كلما مشيت.">الرفيق</button>
+              <button class="chip" type="button" role="tab" id="tab-ship" aria-controls="feat-panel" aria-selected="false" tabindex="-1" data-k="ship" data-alt="شاشة مركبتي في مداري" data-text="رائدك ومركبتك بالشكل الذي تختاره.">مركبتي</button>
+              <button class="chip" type="button" role="tab" id="tab-gate" aria-controls="feat-panel" aria-selected="false" tabindex="-1" data-k="gate" data-alt="شاشة البوابة النجمية في مداري" data-text="مهمات مشي قصيرة تظهر لك، تجمع منها قطعاً من متحف الفلك العربي.">البوابة النجمية</button>
+            </div>
+            <div id="feat-panel" role="tabpanel" aria-labelledby="tab-team">
+              <h3 class="feat-name" id="feat-name">الفرق</h3>
+              <p class="feat-text" id="feat-text">كوّن فريقاً مع عائلتك وأصدقائك، وشجّعوا بعضكم كل يوم.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="paper screen sec-pad">
+    <section class="sec live" id="live" aria-labelledby="live-h">
       <div class="wrap">
-        <h2 class="h-sec" id="how">كيف تلعب</h2>
-        <ol class="steps">
-          <li class="step"><div class="num" dir="ltr">1</div><div><h3>امشِ</h3><p>افتح مداري وامشِ كعادتك. جوالك أو ساعتك يعدّ خطواتك، واللعبة تحوّلها إلى مسافة.</p></div></li>
-          <li class="step"><div class="num" dir="ltr">2</div><div><h3>انضم لفريق</h3><p>كوّن فريقاً مع عائلتك وأصدقائك، وشجّعوا بعضكم كل يوم.</p></div></li>
-          <li class="step"><div class="num" dir="ltr">3</div><div><h3>ادفع دولتك نحو القمر</h3><p>كيلومتراتك تُضاف لرصيد مدينتك ودولتك، وتتابع ترتيبها لحظة بلحظة.</p></div></li>
-        </ol>
-        <h2 class="h-sec" id="features">ماذا تجد في مداري</h2>
-        <div class="feats">
-          <div class="feat"><h3>سباق الدول إلى القمر</h3><p>كيلومتراتك تُضاف لرصيد دولتك، وتتابع ترتيبها لحظة بلحظة.</p></div>
-          <div class="feat"><h3>المبارزات</h3><p>تحدَّ لاعباً آخر وجهاً لوجه، أو ادخل مع فريقك في مبارزة 3 ضد 3 أو فريق ضد فريق.</p></div>
-          <div class="feat"><h3>الفرق</h3><p>كوّن فريقاً مع عائلتك وأصدقائك، وشجّعوا بعضكم كل يوم.</p></div>
-          <div class="feat"><h3>الرفيق</h3><p>بيضة تفقس بخطواتك، ومخلوق يكبر معك كلما مشيت.</p></div>
-          <div class="feat"><h3>مركبتي</h3><p>رائدك ومركبتك بالشكل الذي تختاره.</p></div>
-          <div class="feat"><h3>البوابة النجمية</h3><p>مهمات مشي قصيرة تظهر لك، تجمع منها قطعاً من متحف الفلك العربي.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="shots-area" id="shots" data-slider aria-label="من داخل اللعبة">
-      <div class="wrap">
-        <h2 class="h-shots">من داخل اللعبة</h2>
-        <div class="rail cap">
-          <button class="arrow to-right" type="button" data-to-right aria-label="السابق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <div class="rail-track" data-track tabindex="0">
-            <figure class="shot"><img src="/assets/v3/img/madari-1-nest-ar.webp" srcset="/assets/v3/img/madari-1-nest-ar.webp 540w, /assets/v3/img/madari-1-nest-ar-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="بيض يفقس بخطواتك، ورفيق يكبر معك" width="540" height="960" loading="lazy"><figcaption>بيض يفقس بخطواتك، ورفيق يكبر معك</figcaption></figure>
-            <figure class="shot"><img src="/assets/v3/img/madari-2-my-ship-ar.webp" srcset="/assets/v3/img/madari-2-my-ship-ar.webp 540w, /assets/v3/img/madari-2-my-ship-ar-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="مركبتك ورائدك، بالشكل اللي تختاره" width="540" height="960" loading="lazy"><figcaption>مركبتك ورائدك، بالشكل اللي تختاره</figcaption></figure>
-            <figure class="shot"><img src="/assets/v3/img/madari-3-duels-ar.webp" srcset="/assets/v3/img/madari-3-duels-ar.webp 540w, /assets/v3/img/madari-3-duels-ar-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="تحدَّ لاعب أو فريق، والخطوات تحسم" width="540" height="960" loading="lazy"><figcaption>تحدَّ لاعب أو فريق، والخطوات تحسم</figcaption></figure>
-            <figure class="shot"><img src="/assets/v3/img/madari-4-map-ar.webp" srcset="/assets/v3/img/madari-4-map-ar.webp 540w, /assets/v3/img/madari-4-map-ar-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="كل كيلو تمشيه يقرّب دولتك من القمر" width="540" height="960" loading="lazy"><figcaption>كل كيلو تمشيه يقرّب دولتك من القمر</figcaption></figure>
-            <figure class="shot"><img src="/assets/v3/img/madari-5-countries-ar.webp" srcset="/assets/v3/img/madari-5-countries-ar.webp 540w, /assets/v3/img/madari-5-countries-ar-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="دول الخليج الست في سباق واحد" width="540" height="960" loading="lazy"><figcaption>دول الخليج الست في سباق واحد</figcaption></figure>
-            <figure class="shot"><img src="/assets/v3/img/madari-6-team-ladder-ar.webp" srcset="/assets/v3/img/madari-6-team-ladder-ar.webp 540w, /assets/v3/img/madari-6-team-ladder-ar-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="ترتيب الفرق حسب مبارزاتها" width="540" height="960" loading="lazy"><figcaption>ترتيب الفرق حسب مبارزاتها</figcaption></figure>
+        <div class="live-head">
+          <div>
+            <span class="pill"><span class="dot"></span>مباشر على يوتيوب</span>
+            <h2 class="h2" id="live-h">شاهد خطوات الخليج وهي تزيد</h2>
+            <p class="sub">بث شغال 24 ساعة. الأرقام فيه نفس أرقام اللعبة، وتتحدث كل 15 ثانية.</p>
           </div>
-          <button class="arrow to-left" type="button" data-to-left aria-label="التالي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a href="https://www.youtube.com/watch?v=vpBpK9zGqh0" rel="noopener" target="_blank">افتحه في يوتيوب</a>
         </div>
+        <div class="player">
+          <button class="play" id="play" type="button" aria-label="شغّل البث" data-title="بث مداري المباشر على يوتيوب">
+            <picture>
+              <source type="image/avif" srcset="/assets/v4/img/stream-720.avif 720w, /assets/v4/img/stream-1280.avif 1280w, /assets/v4/img/stream-1920.avif 1920w" sizes="(max-width:1200px) 100vw, 1104px">
+              <img src="/assets/v4/img/stream-1280.webp" srcset="/assets/v4/img/stream-720.webp 720w, /assets/v4/img/stream-1280.webp 1280w, /assets/v4/img/stream-1920.webp 1920w" sizes="(max-width:1200px) 100vw, 1104px" width="1280" height="720" alt="لقطة من بث مداري المباشر" loading="lazy" decoding="async">
+            </picture>
+            <span class="c" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#0A0A12"/></svg></span>
+          </button>
+        </div>
+        <p class="note">البث يشتغل بس لما تضغط، عشان الصفحة تبقى سريعة.</p>
       </div>
     </section>
 
-    <section class="panel">
-      <div class="wrap">
-        <h2>لعبة، لا تطبيق صحي</h2>
-        <p>مداري لا يقدّم نصائح طبية، ولا يقيس شيئاً غير عدد خطواتك. تقرأ اللعبة عدد الخطوات فقط، وبإذنك الصريح. ولا تُستخدم خطواتك لأي إعلان أو تسويق، ولا تُباع أبداً.</p>
+    <section class="sec get" id="get" aria-labelledby="get-h">
+      <div class="art-wrap">
+        <picture>
+          <source media="(max-width:760px)" type="image/avif" srcset="/assets/v4/img/moon-m-720.avif 720w, /assets/v4/img/moon-m-1080.avif 1080w" sizes="100vw">
+          <source media="(max-width:760px)" type="image/webp" srcset="/assets/v4/img/moon-m-720.webp 720w, /assets/v4/img/moon-m-1080.webp 1080w" sizes="100vw">
+          <source type="image/avif" srcset="/assets/v4/img/moon-d-1280.avif 1280w, /assets/v4/img/moon-d-1920.avif 1920w, /assets/v4/img/moon-d-2560.avif 2560w" sizes="100vw">
+          <source type="image/webp" srcset="/assets/v4/img/moon-d-1280.webp 1280w, /assets/v4/img/moon-d-1920.webp 1920w, /assets/v4/img/moon-d-2560.webp 2560w" sizes="100vw">
+          <img class="art" src="/assets/v4/img/moon-d-1920.webp" width="1920" height="1051" alt="" loading="lazy" decoding="async">
+        </picture>
       </div>
-    </section>
-
-    <section class="band go">
+      <div class="shade shade-g"></div>
       <div class="wrap">
-        <h2>ابدأ رحلتك. مدينتك تنتظرك.</h2>
-        <div class="go-actions">
-          <a class="btn dark" href="https://apps.apple.com/sa/app/id6785219045" rel="noopener">حمّل من <span lang="en">App Store</span></a>
-          <a class="btn dark" href="https://play.google.com/store/apps/details?id=com.aryolab.madar" rel="noopener">حمّل من <span lang="en">Google Play</span></a>
+        <div class="eyebrow">المحطة الأخيرة · القمر</div>
+        <h2 class="dsp" id="get-h">ابدأ رحلتك. مدينتك تنتظرك.</h2>
+        <div class="get-row">
+          <div class="stores">
+            <a class="store store-as" href="https://apps.apple.com/sa/app/id6785219045" rel="noopener"><img src="/assets/v4/badges/app-store-ar.svg" width="168" height="56" alt="حمّل مداري من App Store" loading="lazy"></a>
+            <a class="store store-gp" href="https://play.google.com/store/apps/details?id=com.aryolab.madar" rel="noopener"><img src="/assets/v4/badges/google-play-ar.png" width="188" height="56" alt="حمّل مداري من Google Play" loading="lazy"></a>
+          </div>
+          <div class="qr hide-m">
+            <img src="/assets/v4/qr-get.svg" width="92" height="92" alt="رمز QR يفتح مداري في متجر جوالك" loading="lazy">
+            <div>على الكمبيوتر؟<br><strong>صوّره بجوالك وحمّل</strong></div>
+          </div>
+        </div>
+        <div class="health">
+          <h2>لعبة، لا تطبيق صحي</h2>
+          <p>مداري لا يقدّم نصائح طبية، ولا يقيس شيئاً غير عدد خطواتك. تقرأ اللعبة عدد الخطوات فقط، وبإذنك الصريح. ولا تُستخدم خطواتك لأي إعلان أو تسويق، ولا تُباع أبداً.</p>
         </div>
       </div>
     </section>
@@ -125,15 +255,19 @@
 
   <footer class="foot">
     <div class="wrap">
-      <div dir="ltr">© 2026 Aryolab</div>
-      <div class="foot-links">
+      <span dir="ltr">© 2026 Aryolab</span>
+      <nav aria-label="روابط مداري">
         <a href="/madar/privacy/">سياسة الخصوصية</a>
         <a href="/madar/terms/">الشروط</a>
         <a href="/madar/delete-account/">حذف الحساب</a>
         <a href="mailto:support@aryolab.com" dir="ltr">support@aryolab.com</a>
-        <a href="/en/madar/" lang="en" hreflang="en">English</a>
-      </div>
+        <a href="/en/madar/" lang="en" hreflang="en" dir="ltr">English</a>
+      </nav>
     </div>
   </footer>
+
+  <div class="bar show-m" id="bar" aria-hidden="true">
+    <a class="btn-y" href="#get" tabindex="-1">حمّل مداري مجاناً</a>
+  </div>
 </body>
 </html>

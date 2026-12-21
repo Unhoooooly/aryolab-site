@@ -2,122 +2,252 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://jadjquinxcoqqgludnzd.supabase.co; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <title>Madari — Social walking game</title>
-  <meta name="description" content="Your steps fuel your city and country in a team race to the Moon">
+  <meta name="theme-color" content="#05060F">
+  <title>Madari: a free walking game</title>
+  <meta name="description" content="A free walking game. Every step you take brings your city and your country closer to the Moon, together with your family, your friends and the people of your city.">
   <link rel="canonical" href="https://aryolab.com/en/madar/">
   <link rel="alternate" hreflang="ar" href="https://aryolab.com/madar/">
   <link rel="alternate" hreflang="en" href="https://aryolab.com/en/madar/">
   <link rel="alternate" hreflang="x-default" href="https://aryolab.com/madar/">
   <link rel="icon" type="image/svg+xml" href="/assets/v3/brand/aryolab-icon.svg">
   <link rel="apple-touch-icon" href="/assets/v3/brand/aryolab-icon-512.png">
-  <link rel="preload" as="image" type="image/webp" media="(min-width:768px)" imagesrcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" imagesizes="100vw">
-  <link rel="preload" as="image" type="image/webp" media="(max-width:767px)" imagesrcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" imagesizes="100vw">
-  <link rel="stylesheet" href="/assets/v3/site.css">
-  <script src="/assets/v3/site.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aryolab">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:url" content="https://aryolab.com/en/madar/">
+  <meta property="og:title" content="Madari: a free walking game">
+  <meta property="og:description" content="Every step you take brings your city and your country closer to the Moon, together with your family, your friends and the people of your city.">
+  <meta property="og:image" content="https://aryolab.com/assets/v4/og-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A family walking at night on the Jeddah corniche under a large Moon, with the words: Madari: a free walking game">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Madari: a free walking game">
+  <meta name="twitter:description" content="Every step you take brings your city and your country closer to the Moon, together with your family, your friends and the people of your city.">
+  <meta name="twitter:image" content="https://aryolab.com/assets/v4/og-en.jpg">
+  <meta name="twitter:image:alt" content="A family walking at night on the Jeddah corniche under a large Moon, with the words: Madari: a free walking game">
+  <link rel="preload" href="/assets/v3/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/v4/madar.css">
+  <script src="/assets/v4/go.js"></script>
+  <script src="/assets/v4/madar.js" defer></script>
 </head>
-<body class="md">
-  <header class="bar">
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
     <div class="wrap">
-      <div class="bar-start">
-        <a class="brand" href="/en/" aria-label="Aryolab">
-          <img src="/assets/v3/brand/aryolab-mark-dark.svg" alt="" width="54" height="54">
-          <span class="wordmark">ARYO<span>LAB</span></span>
-        </a>
-        <nav>
+      <div class="top-start">
+        <a class="brand" href="/en/" aria-label="Aryolab">ARYOLAB</a>
+        <nav class="nav hide-m" aria-label="Page sections">
           <a href="#how">How to play</a>
-          <a href="#features">What you'll find</a>
-          <a href="#shots">Inside the game</a>
+          <a href="#journey">The journey</a>
+          <a href="#inside">Inside the game</a>
+          <a href="#live">Live stream</a>
         </nav>
       </div>
-      <div class="bar-end">
-        <a class="lang" href="/madar/" lang="ar" hreflang="ar">العربية</a>
-        <a class="btn sm store-top" href="https://apps.apple.com/sa/app/id6785219045" rel="noopener">Download on the App Store</a>
-        <a class="btn sm store-top" href="https://play.google.com/store/apps/details?id=com.aryolab.madar" rel="noopener">Get it on Google Play</a>
-        <a class="btn sm get-top" href="#get">Download</a>
+      <div class="top-end">
+        <a class="lang" href="/madar/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        <a class="btn-y" href="#get">Get it free</a>
       </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="track">
-        <div class="slide">
-          <picture>
-            <source media="(max-width:767px)" type="image/webp" srcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" sizes="100vw">
-            <img class="slide-art" src="/assets/v3/img/art-madari-1920.webp" srcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" sizes="100vw" width="2576" height="1449" alt="A family walking on a glowing path toward the Moon, with rockets racing above." fetchpriority="high">
-          </picture>
-          <div class="shade"></div>
-          <div class="wrap slide-body">
-            <div class="slide-text">
-              <span class="chip">Social walking game</span>
-              <p class="giant">Madari</p>
-              <h1>Your steps fuel your city and country in a team race to the Moon</h1>
-              <p class="lede">Every step you walk pushes your city and your country closer to the Moon, in a race between the Gulf countries. You never walk alone: you walk with your team, your city and everyone on the road with you.</p>
-              <div class="actions" id="get">
-                <a class="btn" href="https://apps.apple.com/sa/app/id6785219045" rel="noopener">Download on the App Store</a>
-                <a class="btn" href="https://play.google.com/store/apps/details?id=com.aryolab.madar" rel="noopener">Get it on Google Play</a>
-              </div>
-              <p class="free">Free to download. Arabic and English.</p>
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="art-wrap">
+        <picture>
+          <source media="(max-width:760px)" type="image/avif" srcset="/assets/v4/img/hero-m-720.avif 720w, /assets/v4/img/hero-m-1080.avif 1080w" sizes="100vw">
+          <source media="(max-width:760px)" type="image/webp" srcset="/assets/v4/img/hero-m-720.webp 720w, /assets/v4/img/hero-m-1080.webp 1080w" sizes="100vw">
+          <source type="image/avif" srcset="/assets/v4/img/hero-d-1280.avif 1280w, /assets/v4/img/hero-d-1920.avif 1920w, /assets/v4/img/hero-d-2560.avif 2560w" sizes="100vw">
+          <source type="image/webp" srcset="/assets/v4/img/hero-d-1280.webp 1280w, /assets/v4/img/hero-d-1920.webp 1920w, /assets/v4/img/hero-d-2560.webp 2560w" sizes="100vw">
+          <img class="art" src="/assets/v4/img/hero-d-1920.webp" width="1920" height="1051" alt="A family walking at night on the Jeddah corniche, with a large Moon over the sea" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="shade shade-m show-m"></div>
+      <div class="shade shade-d"></div>
+      <div class="wrap">
+        <div class="hero-copy">
+          <div class="live-line">
+            <span class="pill"><span class="dot"></span>Live</span>
+            <span class="k">Madari players have walked so far</span>
+          </div>
+          <div class="big num" id="total">…</div>
+          <p class="big-sub">steps since Madari launched on 12 December. Updates every 15 seconds.</p>
+          <h1>Madari</h1>
+          <p class="lead">A free walking game. Every step you take brings your city and your country closer to the Moon, together with your family, your friends and the people of your city.</p>
+          <div class="stores">
+            <a class="store store-as" href="https://apps.apple.com/sa/app/id6785219045" rel="noopener"><img src="/assets/v4/badges/app-store-en.svg" width="168" height="56" alt="Download Madari on the App Store"></a>
+            <a class="store store-gp" href="https://play.google.com/store/apps/details?id=com.aryolab.madar" rel="noopener"><img src="/assets/v4/badges/google-play-en.png" width="188" height="56" alt="Get Madari on Google Play"></a>
+          </div>
+          <p class="fine">Completely free · Arabic and English · iPhone and Android</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec countries" aria-labelledby="c-h">
+      <div class="wrap">
+        <div class="eyebrow">Before you start</div>
+        <h2 class="h2" id="c-h">Which country is yours?</h2>
+        <p class="sub">Pick your flag and see how far your country has come. Every new player brings it closer.</p>
+        <div class="flags">
+          <button class="tile" type="button" data-c="sa" aria-pressed="true" aria-controls="picked"><img src="/assets/v4/flags/sa.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">Saudi Arabia</span><span class="p">…</span></span></button>
+          <button class="tile" type="button" data-c="ae" aria-pressed="false" aria-controls="picked"><img src="/assets/v4/flags/ae.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">UAE</span><span class="p">…</span></span></button>
+          <button class="tile" type="button" data-c="kw" aria-pressed="false" aria-controls="picked"><img src="/assets/v4/flags/kw.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">Kuwait</span><span class="p">…</span></span></button>
+          <button class="tile" type="button" data-c="qa" aria-pressed="false" aria-controls="picked"><img src="/assets/v4/flags/qa.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">Qatar</span><span class="p">…</span></span></button>
+          <button class="tile" type="button" data-c="bh" aria-pressed="false" aria-controls="picked"><img src="/assets/v4/flags/bh.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">Bahrain</span><span class="p">…</span></span></button>
+          <button class="tile" type="button" data-c="om" aria-pressed="false" aria-controls="picked"><img src="/assets/v4/flags/om.svg" width="64" height="42" alt="" loading="lazy"><span class="t"><span class="n">Oman</span><span class="p">…</span></span></button>
+        </div>
+        <div class="picked" id="picked">
+          <div>
+            <div class="t" id="pk-t">Saudi Arabia needs you</div>
+            <div class="l num" id="pk-l">…</div>
+          </div>
+          <a class="btn-y" id="pk-cta" href="#get">Join the Saudi Arabia crew</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec how" id="how" aria-labelledby="how-h">
+      <div class="art-wrap">
+        <picture>
+          <source media="(max-width:760px)" type="image/avif" srcset="/assets/v4/img/clouds-m-720.avif 720w, /assets/v4/img/clouds-m-1080.avif 1080w" sizes="100vw">
+          <source media="(max-width:760px)" type="image/webp" srcset="/assets/v4/img/clouds-m-720.webp 720w, /assets/v4/img/clouds-m-1080.webp 1080w" sizes="100vw">
+          <source type="image/avif" srcset="/assets/v4/img/clouds-d-1280.avif 1280w, /assets/v4/img/clouds-d-1920.avif 1920w, /assets/v4/img/clouds-d-2560.avif 2560w" sizes="100vw">
+          <source type="image/webp" srcset="/assets/v4/img/clouds-d-1280.webp 1280w, /assets/v4/img/clouds-d-1920.webp 1920w, /assets/v4/img/clouds-d-2560.webp 2560w" sizes="100vw">
+          <img class="art" src="/assets/v4/img/clouds-d-1920.webp" width="1920" height="1051" alt="" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="shade shade-m show-m"></div>
+      <div class="shade shade-d"></div>
+      <div class="wrap">
+        <div class="how-copy">
+          <div class="eyebrow">Stop 1 · The sky</div>
+          <h2 class="dsp" id="how-h">How to play</h2>
+          <ol class="steps">
+            <li><div class="n num" aria-hidden="true">1</div><div><h3>Walk</h3><p>Open Madari and walk the way you always do. Your phone or your watch counts your steps, and the game turns them into distance.</p></div></li>
+            <li><div class="n num" aria-hidden="true">2</div><div><h3>Join a team</h3><p>Make a team with your family and friends, and cheer each other on every day.</p></div></li>
+            <li><div class="n num" aria-hidden="true">3</div><div><h3>Push your country toward the Moon</h3><p>Your kilometres add to your city's and your country's total, and you follow its rank moment by moment.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec journey" id="journey" aria-labelledby="j-h">
+      <div class="art-wrap">
+        <picture>
+          <source media="(max-width:760px)" type="image/avif" srcset="/assets/v4/img/orbit-m-720.avif 720w, /assets/v4/img/orbit-m-1080.avif 1080w" sizes="100vw">
+          <source media="(max-width:760px)" type="image/webp" srcset="/assets/v4/img/orbit-m-720.webp 720w, /assets/v4/img/orbit-m-1080.webp 1080w" sizes="100vw">
+          <source type="image/avif" srcset="/assets/v4/img/orbit-d-1280.avif 1280w, /assets/v4/img/orbit-d-1920.avif 1920w, /assets/v4/img/orbit-d-2560.avif 2560w" sizes="100vw">
+          <source type="image/webp" srcset="/assets/v4/img/orbit-d-1280.webp 1280w, /assets/v4/img/orbit-d-1920.webp 1920w, /assets/v4/img/orbit-d-2560.webp 2560w" sizes="100vw">
+          <img class="art art-d" src="/assets/v4/img/orbit-d-1920.webp" width="1920" height="1051" alt="" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="shade shade-j"></div>
+      <div class="wrap">
+        <div class="eyebrow">Stop 2 · Orbit</div>
+        <h2 class="dsp" id="j-h">The Madari players' journey</h2>
+        <p class="sub">We set out from Jeddah, and we pass through the Gulf cities one by one. The Moon is the last stop.</p>
+        <div class="trip">
+          <div class="track" aria-hidden="true">
+            <div class="rail"><div class="fill" id="fill"></div></div>
+            <div class="stop"><i><b></b></i><span>Jeddah</span></div>
+            <div class="stop"><i><b></b></i><span>Riyadh</span></div>
+            <div class="stop"><i><b></b></i><span>Kuwait</span></div>
+            <div class="stop"><i><b></b></i><span>Manama</span></div>
+            <div class="stop"><i><b></b></i><span>Doha</span></div>
+            <div class="stop"><i><b></b></i><span>Abu Dhabi</span></div>
+            <div class="stop"><i><b></b></i><span>Muscat</span></div>
+            <div class="stop moon keep"><i><b></b></i><span>Moon<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="#FFD23F"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="#FFD23F" stroke-width="3" stroke-linecap="round"/></svg></span></div>
+          </div>
+          <p class="sr">The stops: Jeddah, Riyadh, Kuwait, Manama, Doha, Abu Dhabi, Muscat, then the Moon, the last stop, which is still locked.</p>
+          <div class="trip-now">
+            <div class="a" id="trip-a">We have reached: …</div>
+            <div class="b num" id="trip-b"></div>
+          </div>
+        </div>
+
+        <div class="inside" id="inside">
+          <div class="phone">
+            <picture id="shot">
+              <source type="image/avif" srcset="/assets/v4/img/screen-team-en-300.avif 300w, /assets/v4/img/screen-team-en-600.avif 600w, /assets/v4/img/screen-team-en-900.avif 900w" sizes="300px">
+              <source type="image/webp" srcset="/assets/v4/img/screen-team-en-300.webp 300w, /assets/v4/img/screen-team-en-600.webp 600w, /assets/v4/img/screen-team-en-900.webp 900w" sizes="300px">
+              <img src="/assets/v4/img/screen-team-en-600.webp" srcset="/assets/v4/img/screen-team-en-300.webp 300w, /assets/v4/img/screen-team-en-600.webp 600w, /assets/v4/img/screen-team-en-900.webp 900w" sizes="300px" width="300" height="652" alt="The Teams screen in Madari" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="inside-copy">
+            <div class="eyebrow">Inside the game</div>
+            <h2 class="h2">More than just steps</h2>
+            <div class="chips" role="tablist" aria-label="Madari features">
+              <button class="chip" type="button" role="tab" id="tab-team" aria-controls="feat-panel" aria-selected="true" data-k="team" data-alt="The Teams screen in Madari" data-text="Make a team with your family and friends, and cheer each other on every day.">Teams</button>
+              <button class="chip" type="button" role="tab" id="tab-duels" aria-controls="feat-panel" aria-selected="false" tabindex="-1" data-k="duels" data-alt="The Duels screen in Madari" data-text="Challenge another player head to head, or join your team in a 3 vs 3 duel or a team vs team duel.">Duels</button>
+              <button class="chip" type="button" role="tab" id="tab-pet" aria-controls="feat-panel" aria-selected="false" tabindex="-1" data-k="pet" data-alt="The Companion screen in Madari" data-text="An egg that hatches with your steps, and a creature that grows with you the more you walk.">Companion</button>
+              <button class="chip" type="button" role="tab" id="tab-ship" aria-controls="feat-panel" aria-selected="false" tabindex="-1" data-k="ship" data-alt="The My Ship screen in Madari" data-text="Your astronaut and your ship, the way you choose.">My Ship</button>
+              <button class="chip" type="button" role="tab" id="tab-gate" aria-controls="feat-panel" aria-selected="false" tabindex="-1" data-k="gate" data-alt="The Star Gate screen in Madari" data-text="Short walking missions that appear for you, where you collect relics of Arab astronomy.">Star Gate</button>
+            </div>
+            <div id="feat-panel" role="tabpanel" aria-labelledby="tab-team">
+              <h3 class="feat-name" id="feat-name">Teams</h3>
+              <p class="feat-text" id="feat-text">Make a team with your family and friends, and cheer each other on every day.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="paper screen sec-pad">
+    <section class="sec live" id="live" aria-labelledby="live-h">
       <div class="wrap">
-        <h2 class="h-sec" id="how">How to play</h2>
-        <ol class="steps">
-          <li class="step"><div class="num">1</div><div><h3>Walk</h3><p>Open Madari and walk as usual. Your phone or watch counts your steps, and the game turns them into distance.</p></div></li>
-          <li class="step"><div class="num">2</div><div><h3>Join a team</h3><p>Team up with family and friends and cheer each other on every day.</p></div></li>
-          <li class="step"><div class="num">3</div><div><h3>Push your country to the Moon</h3><p>Your kilometers add to your city's and country's total, and you can follow the ranking live.</p></div></li>
-        </ol>
-        <h2 class="h-sec" id="features">What you'll find in Madari</h2>
-        <div class="feats">
-          <div class="feat"><h3>The race to the Moon</h3><p>Your kilometres add to your country's total, and you follow its rank as it moves.</p></div>
-          <div class="feat"><h3>Duels</h3><p>Challenge another player head to head, or bring your team into a 3 v 3 or team v team duel.</p></div>
-          <div class="feat"><h3>Teams</h3><p>Make a team with your family and friends, and cheer each other on every day.</p></div>
-          <div class="feat"><h3>Your companion</h3><p>An egg hatches with your steps, and a creature grows with you as you walk.</p></div>
-          <div class="feat"><h3>My ship</h3><p>Your astronaut and your ship, styled your way.</p></div>
-          <div class="feat"><h3>Star gates</h3><p>Short walking missions that appear for you, with pieces of the Arab astronomy museum to collect.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="shots-area" id="shots" data-slider aria-label="Inside the game">
-      <div class="wrap">
-        <h2 class="h-shots">Inside the game</h2>
-        <div class="rail cap">
-          <button class="arrow to-left" type="button" data-to-left aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <div class="rail-track" data-track tabindex="0">
-            <figure class="shot"><img src="/assets/v3/img/madari-1-nest-en.webp" srcset="/assets/v3/img/madari-1-nest-en.webp 540w, /assets/v3/img/madari-1-nest-en-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="Eggs hatch with your steps. A companion grows with you." width="540" height="960" loading="lazy"><figcaption>Eggs hatch with your steps. A companion grows with you.</figcaption></figure>
-            <figure class="shot"><img src="/assets/v3/img/madari-2-my-ship-en.webp" srcset="/assets/v3/img/madari-2-my-ship-en.webp 540w, /assets/v3/img/madari-2-my-ship-en-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="Your ship and astronaut, styled your way" width="540" height="960" loading="lazy"><figcaption>Your ship and astronaut, styled your way</figcaption></figure>
-            <figure class="shot"><img src="/assets/v3/img/madari-3-duels-en.webp" srcset="/assets/v3/img/madari-3-duels-en.webp 540w, /assets/v3/img/madari-3-duels-en-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="Challenge a player or a team. Steps decide." width="540" height="960" loading="lazy"><figcaption>Challenge a player or a team. Steps decide.</figcaption></figure>
-            <figure class="shot"><img src="/assets/v3/img/madari-4-map-en.webp" srcset="/assets/v3/img/madari-4-map-en.webp 540w, /assets/v3/img/madari-4-map-en-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="Every km you walk brings your country closer to the Moon" width="540" height="960" loading="lazy"><figcaption>Every km you walk brings your country closer to the Moon</figcaption></figure>
-            <figure class="shot"><img src="/assets/v3/img/madari-5-countries-en.webp" srcset="/assets/v3/img/madari-5-countries-en.webp 540w, /assets/v3/img/madari-5-countries-en-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="Six Gulf countries, one race" width="540" height="960" loading="lazy"><figcaption>Six Gulf countries, one race</figcaption></figure>
-            <figure class="shot"><img src="/assets/v3/img/madari-6-team-ladder-en.webp" srcset="/assets/v3/img/madari-6-team-ladder-en.webp 540w, /assets/v3/img/madari-6-team-ladder-en-1080.webp 1080w" sizes="(min-width:1280px) 13vw, (min-width:768px) 28vw, 70vw" alt="Teams ranked by their duels" width="540" height="960" loading="lazy"><figcaption>Teams ranked by their duels</figcaption></figure>
+        <div class="live-head">
+          <div>
+            <span class="pill"><span class="dot"></span>Live on YouTube</span>
+            <h2 class="h2" id="live-h">Watch the Gulf's steps add up</h2>
+            <p class="sub">A stream that runs 24 hours a day. Its numbers are the game's own, and they update every 15 seconds.</p>
           </div>
-          <button class="arrow to-right" type="button" data-to-right aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a href="https://www.youtube.com/watch?v=vpBpK9zGqh0" rel="noopener" target="_blank">Open it on YouTube</a>
         </div>
+        <div class="player">
+          <button class="play" id="play" type="button" aria-label="Play the stream" data-title="The Madari live stream on YouTube">
+            <picture>
+              <source type="image/avif" srcset="/assets/v4/img/stream-720.avif 720w, /assets/v4/img/stream-1280.avif 1280w, /assets/v4/img/stream-1920.avif 1920w" sizes="(max-width:1200px) 100vw, 1104px">
+              <img src="/assets/v4/img/stream-1280.webp" srcset="/assets/v4/img/stream-720.webp 720w, /assets/v4/img/stream-1280.webp 1280w, /assets/v4/img/stream-1920.webp 1920w" sizes="(max-width:1200px) 100vw, 1104px" width="1280" height="720" alt="A frame from the Madari live stream" loading="lazy" decoding="async">
+            </picture>
+            <span class="c" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#0A0A12"/></svg></span>
+          </button>
+        </div>
+        <p class="note">The stream only starts when you tap it, so the page stays fast.</p>
       </div>
     </section>
 
-    <section class="panel">
-      <div class="wrap">
-        <h2>A game, not a health app</h2>
-        <p>Madari gives no medical advice and measures nothing but your step count. The game reads your step count only, with your explicit permission. Your steps are never used for ads or marketing, and never sold.</p>
+    <section class="sec get" id="get" aria-labelledby="get-h">
+      <div class="art-wrap">
+        <picture>
+          <source media="(max-width:760px)" type="image/avif" srcset="/assets/v4/img/moon-m-720.avif 720w, /assets/v4/img/moon-m-1080.avif 1080w" sizes="100vw">
+          <source media="(max-width:760px)" type="image/webp" srcset="/assets/v4/img/moon-m-720.webp 720w, /assets/v4/img/moon-m-1080.webp 1080w" sizes="100vw">
+          <source type="image/avif" srcset="/assets/v4/img/moon-d-1280.avif 1280w, /assets/v4/img/moon-d-1920.avif 1920w, /assets/v4/img/moon-d-2560.avif 2560w" sizes="100vw">
+          <source type="image/webp" srcset="/assets/v4/img/moon-d-1280.webp 1280w, /assets/v4/img/moon-d-1920.webp 1920w, /assets/v4/img/moon-d-2560.webp 2560w" sizes="100vw">
+          <img class="art" src="/assets/v4/img/moon-d-1920.webp" width="1920" height="1051" alt="" loading="lazy" decoding="async">
+        </picture>
       </div>
-    </section>
-
-    <section class="band go">
+      <div class="shade shade-g"></div>
       <div class="wrap">
-        <h2>Start your journey. Your city is waiting.</h2>
-        <div class="go-actions">
-          <a class="btn dark" href="https://apps.apple.com/sa/app/id6785219045" rel="noopener">Download on the App Store</a>
-          <a class="btn dark" href="https://play.google.com/store/apps/details?id=com.aryolab.madar" rel="noopener">Get it on Google Play</a>
+        <div class="eyebrow">Last stop · The Moon</div>
+        <h2 class="dsp" id="get-h">Start your journey. Your city is waiting.</h2>
+        <div class="get-row">
+          <div class="stores">
+            <a class="store store-as" href="https://apps.apple.com/sa/app/id6785219045" rel="noopener"><img src="/assets/v4/badges/app-store-en.svg" width="168" height="56" alt="Download Madari on the App Store" loading="lazy"></a>
+            <a class="store store-gp" href="https://play.google.com/store/apps/details?id=com.aryolab.madar" rel="noopener"><img src="/assets/v4/badges/google-play-en.png" width="188" height="56" alt="Get Madari on Google Play" loading="lazy"></a>
+          </div>
+          <div class="qr hide-m">
+            <img src="/assets/v4/qr-get.svg" width="92" height="92" alt="A QR code that opens Madari in your phone's store" loading="lazy">
+            <div>On a computer?<br><strong>Scan it with your phone to download</strong></div>
+          </div>
+        </div>
+        <div class="health">
+          <h2>A game, not a health app</h2>
+          <p>Madari gives no medical advice, and it measures nothing but your step count. The game reads your step count only, and only with your clear permission. Your steps are never used for any advertising or marketing, and they are never sold.</p>
         </div>
       </div>
     </section>
@@ -125,15 +255,19 @@
 
   <footer class="foot">
     <div class="wrap">
-      <div>© 2026 Aryolab</div>
-      <div class="foot-links">
+      <span>© 2026 Aryolab</span>
+      <nav aria-label="Madari links">
         <a href="/madar/privacy/#en">Privacy policy</a>
         <a href="/madar/terms/#en">Terms</a>
         <a href="/madar/delete-account/#en">Delete account</a>
         <a href="mailto:support@aryolab.com">support@aryolab.com</a>
-        <a href="/madar/" lang="ar" hreflang="ar">العربية</a>
-      </div>
+        <a href="/madar/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+      </nav>
     </div>
   </footer>
+
+  <div class="bar show-m" id="bar" aria-hidden="true">
+    <a class="btn-y" href="#get" tabindex="-1">Get Madari free</a>
+  </div>
 </body>
 </html>

@@ -13,9 +13,10 @@
   <link rel="alternate" hreflang="x-default" href="https://aryolab.com/">
   <link rel="icon" type="image/svg+xml" href="/assets/v3/brand/aryolab-icon.svg">
   <link rel="apple-touch-icon" href="/assets/v3/brand/aryolab-icon-512.png">
-  <link rel="preload" as="image" type="image/webp" media="(min-width:768px)" imagesrcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" imagesizes="100vw">
-  <link rel="preload" as="image" type="image/webp" media="(max-width:767px)" imagesrcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/avif" media="(min-width:768px)" imagesrcset="/assets/v4/img/hero-d-960.avif 960w, /assets/v4/img/hero-d-1280.avif 1280w, /assets/v4/img/hero-d-1920.avif 1920w, /assets/v4/img/hero-d-2560.avif 2560w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/avif" media="(max-width:767px)" imagesrcset="/assets/v4/img/hero-m-720.avif 720w, /assets/v4/img/hero-m-1080.avif 1080w" imagesizes="100vw">
   <link rel="stylesheet" href="/assets/v3/site.css">
+  <link rel="stylesheet" href="/assets/v4/home.css">
   <script src="/assets/v3/site.js"></script>
 </head>
 <body class="co">
@@ -41,17 +42,19 @@
   <main>
     <section class="hero" data-slider data-auto aria-roledescription="carousel" aria-label="Our games">
       <div class="track" data-track>
-        <article class="slide">
+        <article class="slide jn">
           <picture>
-            <source media="(max-width:767px)" type="image/webp" srcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" sizes="100vw">
-            <img class="slide-art" src="/assets/v3/img/art-madari-1920.webp" srcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" sizes="100vw" width="2576" height="1449" alt="A family walking on a glowing path toward the Moon, with rockets racing above." fetchpriority="high">
+            <source media="(max-width:767px)" type="image/avif" srcset="/assets/v4/img/hero-m-720.avif 720w, /assets/v4/img/hero-m-1080.avif 1080w" sizes="100vw">
+            <source media="(max-width:767px)" type="image/webp" srcset="/assets/v4/img/hero-m-720.webp 720w, /assets/v4/img/hero-m-1080.webp 1080w" sizes="100vw">
+            <source type="image/avif" srcset="/assets/v4/img/hero-d-960.avif 960w, /assets/v4/img/hero-d-1280.avif 1280w, /assets/v4/img/hero-d-1920.avif 1920w, /assets/v4/img/hero-d-2560.avif 2560w" sizes="100vw">
+            <img class="slide-art jn" src="/assets/v4/img/hero-d-1920.webp" srcset="/assets/v4/img/hero-d-960.webp 960w, /assets/v4/img/hero-d-1280.webp 1280w, /assets/v4/img/hero-d-1920.webp 1920w, /assets/v4/img/hero-d-2560.webp 2560w" sizes="100vw" width="1920" height="1051" alt="A family walking at night on the Jeddah corniche, with a large Moon over the sea" fetchpriority="high">
           </picture>
           <div class="shade"></div>
           <div class="wrap slide-body">
             <div class="slide-text">
               <span class="chip">Available now</span>
               <p class="giant">Madari</p>
-              <p class="lede">Your steps fuel your city and country in a team race to the Moon</p>
+              <p class="lede">A free walking game. Every step you take brings your city and your country closer to the Moon.</p>
               <div class="cta"><a class="btn" href="/en/madar/">Madari page</a></div>
             </div>
           </div>
@@ -77,7 +80,7 @@
       <div class="hero-foot">
         <div class="wrap">
           <div class="tabs">
-            <button class="tab" type="button" data-tab aria-current="true"><span class="tab-in"><img src="/assets/v3/img/art-madari-thumb.webp" alt="" width="240" height="135"><b>Madari</b></span><span class="line"><i></i></span></button>
+            <button class="tab" type="button" data-tab aria-current="true"><span class="tab-in"><img class="jn" src="/assets/v4/img/home-madari-thumb.webp" alt="" width="240" height="135"><b>Madari</b></span><span class="line"><i></i></span></button>
             <button class="tab" type="button" data-tab aria-current="false"><span class="tab-in"><img src="/assets/v3/img/art-planets-thumb.webp" alt="" width="240" height="135"><b>Madari Planets</b></span><span class="line"><i></i></span></button>
           </div>
           <div class="counter"><b data-count>1</b> <span>/ 2</span></div>

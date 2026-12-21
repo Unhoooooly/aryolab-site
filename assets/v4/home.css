@@ -1,0 +1,15 @@
+/* Company home page (/ and /en/): the Madari slide with the Jeddah night art (v4.1, Adel 21 Dec 2026 21:17).
+   Only the slide and its tab thumbnail marked .jn; assets/v3/site.css and the Madari Planets slide are untouched. */
+
+/* the photo is never mirrored (v3 mirrors the art on the English page) */
+[dir=ltr] .slide-art.jn,[dir=ltr] .tab img.jn{transform:none}
+/* desktop: the family, the lights and the Moon on the left, the text on the right, on both pages */
+.slide-art.jn{object-position:30% 50%}
+@media (min-width:768px){
+  [dir=ltr] .slide.jn .slide-text{margin-inline-start:auto}
+  [dir=ltr] .slide.jn .shade{background:linear-gradient(270deg,rgba(6,8,24,.95) 0%,rgba(6,8,24,.86) 30%,rgba(6,8,24,0) 54%),linear-gradient(180deg,rgba(6,8,24,0) 70%,rgba(6,8,24,.85) 100%)}
+}
+/* phones: the picture band shows the Moon, the lights and the family (the crop of /madar/ on phones) */
+@media (max-width:767px){
+  .slide-art.jn{object-position:32% 72%}
+}

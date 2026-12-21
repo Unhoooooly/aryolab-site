@@ -13,9 +13,27 @@
   <link rel="alternate" hreflang="x-default" href="https://aryolab.com/">
   <link rel="icon" type="image/svg+xml" href="/assets/v3/brand/aryolab-icon.svg">
   <link rel="apple-touch-icon" href="/assets/v3/brand/aryolab-icon-512.png">
-  <link rel="preload" as="image" type="image/webp" media="(min-width:768px)" imagesrcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" imagesizes="100vw">
-  <link rel="preload" as="image" type="image/webp" media="(max-width:767px)" imagesrcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" imagesizes="100vw">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aryolab">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://aryolab.com/">
+  <meta property="og:title" content="Aryolab: استوديو ألعاب وتطبيقات">
+  <meta property="og:description" content="لعبتنا الأولى مداري: لعبة مشي مجانية. كل خطوة تقرّب مدينتك ودولتك من القمر.">
+  <meta property="og:image" content="https://aryolab.com/assets/v4/og-ar.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="عائلة تمشي ليلاً على كورنيش جدة والقمر فوق البحر، ومكتوب: مداري: لعبة مشي مجانية">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aryolab: استوديو ألعاب وتطبيقات">
+  <meta name="twitter:description" content="لعبتنا الأولى مداري: لعبة مشي مجانية. كل خطوة تقرّب مدينتك ودولتك من القمر.">
+  <meta name="twitter:image" content="https://aryolab.com/assets/v4/og-ar.jpg">
+  <meta name="twitter:image:alt" content="عائلة تمشي ليلاً على كورنيش جدة والقمر فوق البحر، ومكتوب: مداري: لعبة مشي مجانية">
+  <link rel="preload" as="image" type="image/avif" media="(min-width:768px)" imagesrcset="/assets/v4/img/hero-d-960.avif 960w, /assets/v4/img/hero-d-1280.avif 1280w, /assets/v4/img/hero-d-1920.avif 1920w, /assets/v4/img/hero-d-2560.avif 2560w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/avif" media="(max-width:767px)" imagesrcset="/assets/v4/img/hero-m-720.avif 720w, /assets/v4/img/hero-m-1080.avif 1080w" imagesizes="100vw">
   <link rel="stylesheet" href="/assets/v3/site.css">
+  <link rel="stylesheet" href="/assets/v4/home.css">
   <script src="/assets/v2/en-redirect.js"></script>
   <script src="/assets/v3/site.js"></script>
 </head>
@@ -42,17 +60,19 @@
   <main>
     <section class="hero" data-slider data-auto aria-roledescription="carousel" aria-label="ألعابنا">
       <div class="track" data-track>
-        <article class="slide">
+        <article class="slide jn">
           <picture>
-            <source media="(max-width:767px)" type="image/webp" srcset="/assets/v3/img/art-madari-phone-640.webp 640w, /assets/v3/img/art-madari-phone-1080.webp 1080w" sizes="100vw">
-            <img class="slide-art" src="/assets/v3/img/art-madari-1920.webp" srcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w, /assets/v3/img/art-madari-2576.webp 2576w" sizes="100vw" width="2576" height="1449" alt="عائلة تمشي على مسار مضيء نحو القمر، وصواريخ تتسابق فوقهم" fetchpriority="high">
+            <source media="(max-width:767px)" type="image/avif" srcset="/assets/v4/img/hero-m-720.avif 720w, /assets/v4/img/hero-m-1080.avif 1080w" sizes="100vw">
+            <source media="(max-width:767px)" type="image/webp" srcset="/assets/v4/img/hero-m-720.webp 720w, /assets/v4/img/hero-m-1080.webp 1080w" sizes="100vw">
+            <source type="image/avif" srcset="/assets/v4/img/hero-d-960.avif 960w, /assets/v4/img/hero-d-1280.avif 1280w, /assets/v4/img/hero-d-1920.avif 1920w, /assets/v4/img/hero-d-2560.avif 2560w" sizes="100vw">
+            <img class="slide-art jn" src="/assets/v4/img/hero-d-1920.webp" srcset="/assets/v4/img/hero-d-960.webp 960w, /assets/v4/img/hero-d-1280.webp 1280w, /assets/v4/img/hero-d-1920.webp 1920w, /assets/v4/img/hero-d-2560.webp 2560w" sizes="100vw" width="1920" height="1051" alt="عائلة تمشي ليلاً على كورنيش جدة، والقمر كبير فوق البحر" fetchpriority="high">
           </picture>
           <div class="shade"></div>
           <div class="wrap slide-body">
             <div class="slide-text">
               <span class="chip">متوفرة الآن</span>
               <p class="giant">مداري</p>
-              <p class="lede">خطواتك وقودٌ لمدينتك ودولتك في سباقٍ جماعي نحو القمر.</p>
+              <p class="lede">لعبة مشي مجانية. كل خطوة تقرّب مدينتك ودولتك من القمر.</p>
               <div class="cta"><a class="btn" href="/madar/">صفحة مداري</a></div>
             </div>
           </div>
@@ -78,7 +98,7 @@
       <div class="hero-foot">
         <div class="wrap">
           <div class="tabs">
-            <button class="tab" type="button" data-tab aria-current="true"><span class="tab-in"><img src="/assets/v3/img/art-madari-thumb.webp" alt="" width="240" height="135"><b>مداري</b></span><span class="line"><i></i></span></button>
+            <button class="tab" type="button" data-tab aria-current="true"><span class="tab-in"><img class="jn" src="/assets/v4/img/home-madari-thumb.webp" alt="" width="240" height="135"><b>مداري</b></span><span class="line"><i></i></span></button>
             <button class="tab" type="button" data-tab aria-current="false"><span class="tab-in"><img src="/assets/v3/img/art-planets-thumb.webp" alt="" width="240" height="135"><b>مداري بلانتس</b></span><span class="line"><i></i></span></button>
           </div>
           <div class="counter" dir="ltr"><b data-count>1</b> <span>/ 2</span></div>
@@ -94,13 +114,16 @@
         </div>
         <h2 class="h-games" id="games">ألعابنا</h2>
         <div class="cards">
-          <div class="card">
-            <img class="card-art" src="/assets/v3/img/art-madari-960.webp" srcset="/assets/v3/img/art-madari-960.webp 960w, /assets/v3/img/art-madari-1440.webp 1440w, /assets/v3/img/art-madari-1920.webp 1920w" sizes="(min-width:1280px) 44vw, 92vw" width="2576" height="1449" alt="" loading="lazy">
+          <div class="card jn">
+            <picture>
+              <source type="image/avif" srcset="/assets/v4/img/hero-d-960.avif 960w, /assets/v4/img/hero-d-1280.avif 1280w, /assets/v4/img/hero-d-1920.avif 1920w, /assets/v4/img/hero-d-2560.avif 2560w" sizes="(min-width:1280px) 44vw, 92vw">
+              <img class="card-art jn" src="/assets/v4/img/hero-d-1280.webp" srcset="/assets/v4/img/hero-d-960.webp 960w, /assets/v4/img/hero-d-1280.webp 1280w, /assets/v4/img/hero-d-1920.webp 1920w, /assets/v4/img/hero-d-2560.webp 2560w" sizes="(min-width:1280px) 44vw, 92vw" width="1280" height="701" alt="" loading="lazy" decoding="async">
+            </picture>
             <div class="card-shade"></div>
             <div class="card-text">
               <span class="chip">متوفرة الآن</span>
               <h3 class="card-name">مداري</h3>
-              <p class="card-line">خطواتك وقودٌ لمدينتك ودولتك في سباقٍ جماعي نحو القمر.</p>
+              <p class="card-line">لعبة مشي مجانية. كل خطوة تقرّب مدينتك ودولتك من القمر.</p>
               <a class="btn md" href="/madar/">صفحة مداري</a>
             </div>
           </div>

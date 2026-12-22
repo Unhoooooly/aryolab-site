@@ -27,9 +27,8 @@
       cta: function (c) { return 'انضم لطاقم ' + T.names[c]; },
       line: function (n, s) {
         if (s > 0) return T.count(n) + ' مشوا ' + fmt(s) + ' خطوة منذ الإطلاق.';
-        if (n === 0) return 'ما فيه لاعبين للحين. كن أول واحد يرفع علمها.';
-        if (n < 3) return T.count(n) + ' للحين. أرقامها تطلع لما يصيرون 3 لاعبين.';
-        return T.count(n) + ' للحين. أرقامها تطلع مع أول خطواتهم.';
+        // no steps from the server yet: the server alone decides when a country's number shows (owner, 22 Dec 2026)
+        return n === 0 ? 'كن أول لاعب' : 'تحتاج لاعبين أكثر';
       }
     },
     en: {
@@ -42,9 +41,7 @@
       cta: function (c) { return 'Join the ' + T.names[c].replace(/^the /, '') + ' crew'; },
       line: function (n, s) {
         if (s > 0) return T.count(n) + ' have walked ' + fmt(s) + ' steps since launch.';
-        if (n === 0) return 'No players yet. Be the first to raise its flag.';
-        if (n < 3) return T.count(n) + ' so far. Its numbers show once it has 3 players.';
-        return T.count(n) + ' so far. Its numbers show with their first steps.';
+        return n === 0 ? 'Be the first player' : 'Needs more players';
       }
     }
   }[lang];
